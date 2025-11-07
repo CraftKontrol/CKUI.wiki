@@ -8,16 +8,20 @@ It manage content changes based on the current project state.
 #### Usage
 There is two main areas :
 
+
+<img width="1282" height="567" alt="Debug CKUI" src="https://github.com/user-attachments/assets/6aa7ca55-e45a-45f0-a1f1-c1c6c3f569de" />
+
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
 
 * The System tab on the top menu is used to debug realtime CPU / GPU / Memory consumption and states.
+> This allows to monitor the current project performance and states.
+> Must be closed when not used to avoid performance drop.
 
-<img width="1282" height="567" alt="Debug CKUI" src="https://github.com/user-attachments/assets/6aa7ca55-e45a-45f0-a1f1-c1c6c3f569de" />
-
-
-
-
+#### Troubleshooting
+- Ensure to identify the bottlenecks in the State Machine logic.
+- Verify for each Module the cooking time and memory usage.
+- Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
 
 ## Parameters
