@@ -33,11 +33,12 @@ Everthing outside of this box will be ignored in the depth data.
 <img width="402" height="406" alt="image" src="https://github.com/user-attachments/assets/8741dc4a-b4ed-4791-8722-29ff92eb01c3" />
 
 The Calibration page allows to adjust the position, rotation and scale of the Point Cloud and the Bounding Box separately.
-> * Use the Transform settings to adjust the Point Cloud position, rotation and scale.
-> it must be adjusted to match the physical position of the Kinect Azure device in the real world.
-> The real world ground plane should align with the Bounding Box base.
-> * Use the Bounding Box settings to adjust the Bounding Box position, rotation and scale.
-> it must be adjusted to define the area of interest for depth data cropping.
+
+- Use the Transform settings to adjust the Point Cloud position, rotation and scale.
+> * it must be adjusted to match the physical position of the Kinect Azure device in the real world.
+> * The real world ground plane should align with the Bounding Box base.
+- Use the Bounding Box settings to adjust the Bounding Box position, rotation and scale.
+> * it must be adjusted to define the area of interest for depth data cropping.
 
 #### Parameters
 | Parameter | Type | Description |
