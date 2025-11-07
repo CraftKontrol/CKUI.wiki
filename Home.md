@@ -22,7 +22,7 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 #### Getting Started
 
 ##### Main Interface
-<img width="720" height="576" alt="CKUI Main" src="https://github.com/user-attachments/assets/b00e7ee0-f6af-4a0b-976a-27dfccc8ed04" />
+<img width="720" height="360" alt="CKUI Main" src="https://github.com/user-attachments/assets/b00e7ee0-f6af-4a0b-976a-27dfccc8ed04" />
 
 
 The main interface of the CKUI System provides access to all modules and settings.
