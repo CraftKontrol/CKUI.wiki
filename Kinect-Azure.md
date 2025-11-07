@@ -23,6 +23,7 @@ Features:
 |Fps|Menu| The frames per second (FPS) for the sensor. |
 |Colorres|Menu| The resolution for the color stream. |
 |Depthmode|Menu| The mode for the depth stream. |
+|----------------------|------|---------------------------------|
 |Page|Streams| The current streams page. |
 |Colorheader|Header||
 |Remapimagecolor|Toggle| Indicates if the color image should be remapped. |
@@ -38,6 +39,7 @@ Features:
 |Remapimageplayeridx|Toggle| Indicates if the player index image should be remapped. |
 |Bodyimageplayeridx|Toggle| Indicates if the body image should be remapped. |
 |Mirrorimageplayeridx|Toggle| Indicates if the player index image should be mirrored. |
+|----------------------|------|---------------------------------|
 |Page|Body Tracking| The current body tracking page. |
 |Setupheader|Header| Body Tracking Setup |
 |Modelpath|File| The file path to the body tracking model. |
@@ -49,6 +51,7 @@ Features:
 |Maxplayers|Int| The maximum number of players to track. |
 |Relbonerotations|Toggle| Indicates if relative bone rotations are used. |
 |Worldspace|Toggle| Indicates if world space coordinates are used. |
+|----------------------|------|---------------------------------|
 |Page|Calibration| The current calibration page. |
 |Transformheader|Header| Calibration Point Cloud Transform Settings |
 |Tpointsx|XYZ| Point Cloud Transform X |
