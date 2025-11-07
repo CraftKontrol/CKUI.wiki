@@ -16,6 +16,7 @@ Features:
 #### Usage
 - Connect the Kinect Azure device via Bluetooth using the Relay Address.
 - Ensure the Active Device toggle is enabled to activate the Kinect Azure device.
+<img width="720" height="360" alt="Kinect Setup" src="https://github.com/user-attachments/assets/f15548cb-1493-456d-ba1e-a9ea272f762b" />
 
 
 
