@@ -24,7 +24,3 @@ There is two main areas :
 - Verify for each Module the cooking time and memory usage.
 
 
-## Parameters
-| Parameter | Type | Description |
-|----------------------|------|---------------------------------|
-|Contentmanager|COMP||
