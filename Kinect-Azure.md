@@ -29,6 +29,8 @@ The Kinect tab is divided in two areas : Parameters and the Viewer.
 The Yellow box in the viewer represents the bounding box used for depth cropping.
 Everthing outside of this box will be ignored in the depth data.
 
+3. Calibrate the Kinect Azure device using the Calibration page.
+
 
 #### Parameters
 | Parameter | Type | Description |
