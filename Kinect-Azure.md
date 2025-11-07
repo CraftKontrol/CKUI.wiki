@@ -40,7 +40,8 @@ The Calibration page allows to adjust the position, rotation and scale of the Po
 ![Enregistrement_Kinect](https://github.com/user-attachments/assets/3a72339a-d589-4dff-a585-0f448e795c3f)
 - Use the Bounding Box settings to adjust the Bounding Box position, rotation and scale.
 > * it must be adjusted to define the area of interest for depth data cropping.
-![Enregistrement_Kinect_2](https://github.com/user-attachments/assets/4e842d2f-31db-43ca-8245-e3d2d0ba2d12)
+![Enregistrement_Kinect_2](https://github.com/user-attachments/assets/bfad6727-8152-4738-a453-4846deda73b5)
+
 
 #### Parameters
 | Parameter | Type | Description |
