@@ -30,6 +30,7 @@ The Yellow box in the viewer represents the bounding box used for depth cropping
 Everthing outside of this box will be ignored in the depth data.
 
 3. Calibrate the Kinect Azure device using the Calibration page.
+<img width="402" height="406" alt="image" src="https://github.com/user-attachments/assets/8741dc4a-b4ed-4791-8722-29ff92eb01c3" />
 
 
 #### Parameters
