@@ -9,8 +9,7 @@ It connects directly to the CKLib UI system for seamless integration.
 <img width="860" height="512" alt="image" src="https://github.com/user-attachments/assets/6774e23f-21d3-49d1-b18b-6675900d3efc" />
 
 The rendering module provides parameters to adjust the main rendering and generic post processing effects settings.
-- The Render page allows to adjust the main rendering settings such as resolution, aspect ratio, antialiasing, transparency and more.
-- The HBAO page allows to adjust the Horizon Based Ambient Occlusion effect settings.
+- The Render page allows to adjust the main rendering settings such as resolution, aspect ratio, antialiasing, pixelformat etc.
 - The Bloom page allows to adjust the Bloom effect settings.
 - The Starburst page allows to adjust the Starburst effect settings.
 
