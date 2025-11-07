@@ -16,7 +16,8 @@ Features:
 #### Usage
 1. Connect the Kinect Azure device via Bluetooth using the Relay Address.
 2. Ensure the Active Device toggle is enabled to activate the Kinect Azure device.
-<img width="720" height="288" alt="Kinect Setup" src="https://github.com/user-attachments/assets/f15548cb-1493-456d-ba1e-a9ea272f762b" />
+![Enregistrement_Kinect_0](https://github.com/user-attachments/assets/2cf24c18-fc34-4f85-91fc-694336553960)
+
 
 The Kinect tab is divided in two areas : Parameters and the Viewer.
 > * The Parameters area allows to configure the Kinect Azure device settings, streams, body tracking and calibration.
