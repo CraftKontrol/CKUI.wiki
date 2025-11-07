@@ -7,7 +7,7 @@ It includes support for various input devices, such as Leap Motion, Kinect, and 
 
 #### Modules
 
-- **ContentManager** - Module for managing and organizing content within the CKUI system
+- [**ContentManager**](https://github.com/CraftKontrol/CKUI/wiki/Content-Manager) - Module for managing and organizing content within the CKUI system
 - **Output** - Module for handling output configuration and display management
 - **Rendering** - Module for rendering pipeline and visual output processing
 - **Sensors** - Module for sensor input integration and data processing
