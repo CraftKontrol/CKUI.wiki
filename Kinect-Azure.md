@@ -14,13 +14,16 @@ Features:
 - Real-time data processing and output
 
 #### Usage
-- Connect the Kinect Azure device via Bluetooth using the Relay Address.
-- Ensure the Active Device toggle is enabled to activate the Kinect Azure device.
+1. Connect the Kinect Azure device via Bluetooth using the Relay Address.
+2. Ensure the Active Device toggle is enabled to activate the Kinect Azure device.
 <img width="720" height="288" alt="Kinect Setup" src="https://github.com/user-attachments/assets/f15548cb-1493-456d-ba1e-a9ea272f762b" />
 
 The Kinect tab is divided in two areas : Parameters and the Viewer.
-The Parameters area allows to configure the Kinect Azure device settings, streams, body tracking and calibration.
-The Viewer area provides a real-time preview of the selected data stream (Point Cloud, Body Tracking).
+> * The Parameters area allows to configure the Kinect Azure device settings, streams, body tracking and calibration.
+> * The Viewer area provides a real-time preview of the selected data stream (Point Cloud, Body Tracking).
+
+> note: to navigate in the viewer use left click = orbit, Middle click = Zoom, Right click = Pan.
+
 
 
 The Yellow box in the viewer represents the bounding box used for depth cropping.
