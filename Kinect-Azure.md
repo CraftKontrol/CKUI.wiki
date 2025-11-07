@@ -37,6 +37,7 @@ The Calibration page allows to adjust the position, rotation and scale of the Po
 - Use the Transform settings to adjust the Point Cloud position, rotation and scale.
 > * it must be adjusted to match the physical position of the Kinect Azure device in the real world.
 > * The real world ground plane should align with the Bounding Box base.
+
 - Use the Bounding Box settings to adjust the Bounding Box position, rotation and scale.
 > * it must be adjusted to define the area of interest for depth data cropping.
 
