@@ -15,13 +15,13 @@ There is two main areas :
 > it remains open on this fixed part of the UI.
 
 * The System tab on the top menu is used to debug realtime CPU / GPU / Memory consumption and states.
-> This allows to monitor the current project performance and states.
-> Must be closed when not used to avoid performance drop.
+> * This allows to monitor the current project performance and states.
+> * Must be closed when not used to avoid performance drop.
+> * Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
 #### Troubleshooting
 - Ensure to identify the bottlenecks in the State Machine logic.
 - Verify for each Module the cooking time and memory usage.
-- Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
 
 ## Parameters
