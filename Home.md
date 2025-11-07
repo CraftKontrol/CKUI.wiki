@@ -29,3 +29,5 @@ The main interface of the CKUI System provides access to all modules and setting
 From here, you can configure your project, manage content, and set up input devices.
 It automatically adapts to the components added to the project.
 All CKUI modules appear on the top menu bar for easy access.
+
+> note: the Perform tab is used to switch to a clean performance mode, hiding all UI elements for a maximum performance.
