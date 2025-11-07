@@ -13,7 +13,14 @@ Features:
 - Parameter change handling and device configuration
 - Real-time data processing and output
 
-## Parameters
+#### Usage
+- Connect the Kinect Azure device via Bluetooth using the Relay Address.
+- Ensure the Active Device toggle is enabled to activate the Kinect Azure device.
+
+
+
+
+#### Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
 |Page|Setup| The current setup page. |
