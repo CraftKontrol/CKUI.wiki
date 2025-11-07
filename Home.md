@@ -5,6 +5,11 @@ This is the home page of the CKUI Wiki documentation. Here you will find informa
 The CKUI System is designed to provide a flexible and user-friendly interface for building interactive installations using TouchDesigner. 
 It includes support for various input devices, such as Leap Motion, Kinect, and more.
 
+#### How it Works
+It leverages a modular architecture, with automatic management of UI components based on the current parts added to the project. 
+This allows for easy customization and scalability, making it suitable for a wide range of applications, and using one manageable interface.
+Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures a seamless integration of content management, user interaction, and system operations.
+
 #### Modules
 
 - [**ContentManager**](https://github.com/CraftKontrol/CKUI/wiki/Content-Manager) - Module for managing and organizing content within the CKUI system
@@ -14,3 +19,4 @@ It includes support for various input devices, such as Leap Motion, Kinect, and 
 - [**System**](https://github.com/CraftKontrol/CKUI/wiki/System) - Core system module for fundamental CKUI operations
 - [**UI**](https://github.com/CraftKontrol/CKUI/wiki/UI) - User interface module for interactive controls and displays
 
+#### Getting Started
