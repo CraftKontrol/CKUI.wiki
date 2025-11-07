@@ -77,7 +77,7 @@ The Calibration page allows to adjust the position, rotation and scale of the Po
 |Mirrorimageplayeridx|Toggle| Indicates if the player index image should be mirrored. |
 |----------------------|------|---------------------------------|
 |Page|Body Tracking| The current body tracking page. |
-|Setupheader|Header| Body Tracking Setup |
+|Setupheader|Header| |
 |Modelpath|File| The file path to the body tracking model. |
 |Proccessingmode|Menu| The processing mode for body tracking. |
 |Gpu|Int| The GPU index to use for processing. |
@@ -89,7 +89,7 @@ The Calibration page allows to adjust the position, rotation and scale of the Po
 |Worldspace|Toggle| Indicates if world space coordinates are used. |
 |----------------------|------|---------------------------------|
 |Page|Calibration| The current calibration page. |
-|Transformheader|Header| Calibration Point Cloud Transform Settings |
+|Transformheader|Header| Point Cloud Transform Settings |
 |Tpointsx|XYZ| Point Cloud Transform X |
 |Tpointsy|XYZ| Point Cloud Transform Y |
 |Tpointsz|XYZ| Point Cloud Transform Z |
@@ -103,7 +103,7 @@ The Calibration page allows to adjust the position, rotation and scale of the Po
 |Ppointsx|XYZ| Point Cloud Position X |
 |Ppointsy|XYZ| Point Cloud Position Y |
 |Ppointsz|XYZ| Point Cloud Position Z |
-|Boundingboxheader|Header| Calibration Bounding Box Settings |
+|Boundingboxheader|Header| Bounding Box Settings |
 |Active|Toggle| Indicates if the bounding box is active. | 
 |Tbbx|XYZ| Bounding Box Transform X |
 |Tbby|XYZ| Bounding Box Transform Y |
