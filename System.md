@@ -9,7 +9,7 @@ It manage content changes based on the current project state.
 There is two main areas :
 
 
-<img width="1282" height="567" alt="Debug CKUI" src="https://github.com/user-attachments/assets/6aa7ca55-e45a-45f0-a1f1-c1c6c3f569de" />
+<img width="1080" height="512" alt="Debug CKUI" src="https://github.com/user-attachments/assets/6aa7ca55-e45a-45f0-a1f1-c1c6c3f569de" />
 
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
