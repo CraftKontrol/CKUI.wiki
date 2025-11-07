@@ -13,9 +13,8 @@ There is two main areas :
 
 * The System tab on the top menu is used to debug realtime CPU / GPU / Memory consumption and states.
 
-<img width="161" height="574" alt="image" src="https://github.com/user-attachments/assets/df6a9b1d-b4ee-468a-b0af-ff23f983b6ab" />
+<img width="1282" height="567" alt="Debug CKUI" src="https://github.com/user-attachments/assets/6aa7ca55-e45a-45f0-a1f1-c1c6c3f569de" />
 
-<img width="1118" height="467" alt="image" src="https://github.com/user-attachments/assets/d5b6e9f9-dc34-460c-9e88-6ac5c8de590a" />
 
 
 
