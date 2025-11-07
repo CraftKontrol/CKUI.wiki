@@ -8,4 +8,4 @@ It allows to manage multiple sensor inputs such as Kinect, Lidar, and others.
 ## Getting Started
 
 The main interface of the CKLib UI Sensors Module is the "Sensors" Tab.
-<img width="720" height="512" alt="image" src="https://github.com/user-attachments/assets/5b27cc3b-71dc-4d72-a2c4-b7746b41a410" />
+<img width="720" height="360" alt="image" src="https://github.com/user-attachments/assets/5b27cc3b-71dc-4d72-a2c4-b7746b41a410" />
