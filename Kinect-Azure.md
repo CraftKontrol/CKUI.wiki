@@ -12,77 +12,70 @@ Features:
 - Point Cloud preview and visualization
 - Parameter change handling and device configuration
 - Real-time data processing and output
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
+
 ## Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
+|Page|Setup| The current setup page. |
 |Deviceheader|Header||
-|Relayaddress|Str||
-|Activedevice|Toggle||
-|Sensor|StrMenu||
-|Fps|Menu||
-|Colorres|Menu||
-|Depthmode|Menu||
+|Relayaddress|Str| The IP address of the Kinect Azure Relay Bluetooth device. |
+|Activedevice|Toggle| Indicates if the Kinect Azure device is active. |
+|Fps|Menu| The frames per second (FPS) for the sensor. |
+|Colorres|Menu| The resolution for the color stream. |
+|Depthmode|Menu| The mode for the depth stream. |
+|Page|Streams| The current streams page. |
 |Colorheader|Header||
-|Remapimagecolor|Toggle||
-|Bodyimagecolor|Toggle||
-|Mirrorimagecolor|Toggle||
+|Remapimagecolor|Toggle| Indicates if the color image should be remapped. |
+|Bodyimagecolor|Toggle| Indicates if the body image should be remapped. |
+|Mirrorimagecolor|Toggle| Indicates if the color image should be mirrored. |
 |Pointcloudheader|Header||
-|Activepointcloud|Toggle||
-|Remapimagepointcloud|Toggle||
-|Bodyimagepointcloud|Toggle||
-|Mirrorimagepointcloud|Toggle||
+|Activepointcloud|Toggle| Indicates if the point cloud is active. |
+|Remapimagepointcloud|Toggle| Indicates if the point cloud image should be remapped. |
+|Bodyimagepointcloud|Toggle| Indicates if the body image should be remapped. |
+|Mirrorimagepointcloud|Toggle| Indicates if the point cloud image should be mirrored. |
 |Playerindexheader|Header||
-|Activeplayeridx|Toggle||
-|Remapimageplayeridx|Toggle||
-|Bodyimageplayeridx|Toggle||
-|Mirrorimageplayeridx|Toggle||
-|Setupheader|Header||
-|Modelpath|File||
-|Proccessingmode|Menu||
-|Gpu|Int||
-|Orientation|Menu||
+|Activeplayeridx|Toggle| Indicates if the player index is active. |
+|Remapimageplayeridx|Toggle| Indicates if the player index image should be remapped. |
+|Bodyimageplayeridx|Toggle| Indicates if the body image should be remapped. |
+|Mirrorimageplayeridx|Toggle| Indicates if the player index image should be mirrored. |
+|Page|Body Tracking| The current body tracking page. |
+|Setupheader|Header| Body Tracking Setup |
+|Modelpath|File| The file path to the body tracking model. |
+|Proccessingmode|Menu| The processing mode for body tracking. |
+|Gpu|Int| The GPU index to use for processing. |
+|Orientation|Menu| The orientation of the body tracking. |
 |Boodytrackingchopheader|Header||
-|Activechopdata|Toggle||
-|Maxplayers|Int||
-|Relbonerotations|Toggle||
-|Worldspace|Toggle||
-|Transformheader|Header||
-|Tpointsx|XYZ||
-|Tpointsy|XYZ||
-|Tpointsz|XYZ||
-|Rpointsx|XYZ||
-|Rpointsy|XYZ||
-|Rpointsz|XYZ||
-|Spointsx|XYZ||
-|Spointsy|XYZ||
-|Spointsz|XYZ||
-|Scalepoints|Float||
-|Ppointsx|XYZ||
-|Ppointsy|XYZ||
-|Ppointsz|XYZ||
-|Boundingboxheader|Header||
-|Active|Toggle||
-|Tbbx|XYZ||
-|Tbby|XYZ||
-|Tbbz|XYZ||
-|Rbbx|XYZ||
-|Rbby|XYZ||
-|Rbbz|XYZ||
-|Sbbx|XYZ||
-|Sbby|XYZ||
-|Sbbz|XYZ||
-|Pbbx|XYZ||
-|Pbby|XYZ||
-|Pbbz|XYZ||
-|Scalebb|Float||
+|Activechopdata|Toggle| Indicates if the body tracking CHOP data is active. |
+|Maxplayers|Int| The maximum number of players to track. |
+|Relbonerotations|Toggle| Indicates if relative bone rotations are used. |
+|Worldspace|Toggle| Indicates if world space coordinates are used. |
+|Page|Calibration| The current calibration page. |
+|Transformheader|Header| Calibration Point Cloud Transform Settings |
+|Tpointsx|XYZ| Point Cloud Transform X |
+|Tpointsy|XYZ| Point Cloud Transform Y |
+|Tpointsz|XYZ| Point Cloud Transform Z |
+|Rpointsx|XYZ| Point Cloud Rotation X |
+|Rpointsy|XYZ| Point Cloud Rotation Y |
+|Rpointsz|XYZ| Point Cloud Rotation Z |
+|Spointsx|XYZ| Point Cloud Scale X |
+|Spointsy|XYZ| Point Cloud Scale Y |
+|Spointsz|XYZ| Point Cloud Scale Z |
+|Scalepoints|Float| Point Cloud Scale |
+|Ppointsx|XYZ| Point Cloud Position X |
+|Ppointsy|XYZ| Point Cloud Position Y |
+|Ppointsz|XYZ| Point Cloud Position Z |
+|Boundingboxheader|Header| Calibration Bounding Box Settings |
+|Active|Toggle| Indicates if the bounding box is active. | 
+|Tbbx|XYZ| Bounding Box Transform X |
+|Tbby|XYZ| Bounding Box Transform Y |
+|Tbbz|XYZ| Bounding Box Transform Z |
+|Rbbx|XYZ| Bounding Box Rotation X |
+|Rbby|XYZ| Bounding Box Rotation Y |
+|Rbbz|XYZ| Bounding Box Rotation Z |
+|Sbbx|XYZ| Bounding Box Scale X |
+|Sbby|XYZ| Bounding Box Scale Y |
+|Sbbz|XYZ| Bounding Box Scale Z |
+|Pbbx|XYZ| Bounding Box Position X |
+|Pbby|XYZ| Bounding Box Position Y |
+|Pbbz|XYZ| Bounding Box Position Z |
+|Scalebb|Float| Bounding Box Scale |
