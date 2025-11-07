@@ -7,8 +7,9 @@ It allows to manage multiple output windows with different resolutions and setti
 It Connects directly to the CKLib UI system for seamless integration.
 
 #### Usage
+![Enregistrement_Kinect_3](https://github.com/user-attachments/assets/02335f65-cd30-4e74-b936-0401efed8acf)
 
-![20251107-1130-55 3739962](https://github.com/user-attachments/assets/a7b759c4-2c1d-4535-9c19-d1b90e3d4f8c)
+
 
 
 ## Parameters
