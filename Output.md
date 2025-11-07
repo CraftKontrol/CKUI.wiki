@@ -7,24 +7,35 @@ It allows to manage multiple output windows with different resolutions and setti
 It Connects directly to the CKLib UI system for seamless integration.
 
 #### Usage
+1. Ensure the topselect parameter is set to the desired TOP for output.
+2. Configure the resolution, monitor, and other settings for each output window as needed.
+3. Press the Open toggle to activate the output window.
+
 ![Enregistrement_Kinect_3](https://github.com/user-attachments/assets/02335f65-cd30-4e74-b936-0401efed8acf)
 
 
+#### Troubleshooting
+- Ensure that the monitors intended for output are properly connected and recognized by the system.
+- Verify that the resolution settings for each output window are compatible with the connected monitors.
+- Check if the flip and flop settings are correctly configured for the desired output orientation.
+- Make sure that the Vsync settings are appropriate for the performance requirements of your application.
 
 
 ## Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
-|Addnew|Pulse||
-|Deletelast|Pulse||
-|Header1|Header||
-|Topselect1|TOP||
-|Resolution1w|WH||
-|Resolution1h|WH||
-|Monitor1|Int||
-|Fill1|Toggle||
-|Vsync1|Menu||
-|Flip1|Menu||
-|Flop1|Menu||
-|Space1|Header||
-|Open1|Toggle||
+|Addnew|Pulse| Adds a new output window. |
+|Deletelast|Pulse| Deletes the last output window. |
+|Header1|Header| Output Window 1 |
+|Topselect1|TOP| The TOP to use for the output window. |
+|Resolution1w|WH| The width resolution for the output window. |
+|Resolution1h|WH| The height resolution for the output window. |
+|Monitor1|Int| The monitor to use for the output window. |
+|Fill1|Toggle| Indicates if the output window should be filled. |
+|Vsync1|Menu| The Vsync setting for the output window. |
+|Flip1|Menu| The flip setting for the output window. |
+|Flop1|Menu| The flop setting for the output window. |
+|Open1|Toggle| Indicates if the output window is open. |
+|----------------------|------|---------------------------------|
+|Header2|Header| Output Window 2 |
+etc..
