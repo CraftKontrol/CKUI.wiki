@@ -1,5 +1,5 @@
 # CKUI Wiki Home
-## Version 1.001
+## Version 1.002
 ### Author: Arnaud Cassone © Artcraft Visuals
 This is the home page of the CKUI Wiki documentation. Here you will find information about the CKUI System, its modules, and how to use them effectively in your interactive projects.
 The CKUI System is designed to provide a flexible and user-friendly interface for building interactive installations using TouchDesigner. 
