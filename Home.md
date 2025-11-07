@@ -20,3 +20,4 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 - [**UI**](https://github.com/CraftKontrol/CKUI/wiki/UI) - User interface module for interactive controls and displays
 
 #### Getting Started
+<img width="1282" height="752" alt="image" src="https://github.com/user-attachments/assets/9091bc1c-b16c-46e4-ac2d-125909820451" />
