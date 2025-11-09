@@ -2,8 +2,8 @@
 ## Version 1.022
 ### Author: Arnaud Cassone © Artcraft Visuals
 Manage Multiple Lidars in One Area with Blob Detection in World Space.
-It handles area blob detection in world space with multiple lidars.
-It allows to manage the area size and lidars placement.
+- It handles area blob detection in world space with multiple lidars.
+- It allows to manage the area size and lidars placement.
 
 Features:
 - Multi-lidars blob detection
@@ -16,21 +16,21 @@ Features:
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
 |Mainarea|Header||
-|Active|Toggle||
-|Debug|Toggle||
-|Areascalemw|WH||
-|Areascalemh|WH||
-|Renderscalemultiplicator|Float||
-|Maxblobs|Int||
-|Maxpointdistanceinblob|Float||
-|Maxblobmovement|Float||
-|Sensors|Sequence||
+|Active|Toggle| Indicates if the main sensor & blob tracking is active |
+|Debug|Toggle| Indicates if debugging mode is enabled |
+|Areascalemw|WH| Width of the area in world units |
+|Areascalemh|WH| Height of the area in world units |
+|Renderscalemultiplicator|Float| Multiplier for render scale |
+|Maxblobs|Int| Maximum number of blobs to detect |
+|Maxpointdistanceinblob|Float| Maximum distance between points in a blob |
+|Maxblobmovement|Float| Maximum allowed movement of a blob between frames |
+|Sensors|Sequence| Add or remove sensors |
 |Sensors0sensor|Header||
-|Sensors0lidar|CHOP||
-|Sensors0invertx|Toggle||
-|Sensors0inverty|Toggle||
-|Sensors0correctionx|XY||
-|Sensors0correctiony|XY||
-|Sensors0sensorpositionx|XY||
-|Sensors0sensorpositiony|XY||
-|Sensors0rotation|Float||
+|Sensors0lidar|CHOP| Sensor input for lidar data |
+|Sensors0invertx|Toggle| Invert the X axis of the sensor data |
+|Sensors0inverty|Toggle| Invert the Y axis of the sensor data |
+|Sensors0correctionx|XY| Correction values for X axis |
+|Sensors0correctiony|XY| Correction values for Y axis |
+|Sensors0sensorpositionx|XY| X position of the sensor in world space |
+|Sensors0sensorpositiony|XY| Y position of the sensor in world space |
+|Sensors0rotation|Float| Rotation of the sensor in degrees |
