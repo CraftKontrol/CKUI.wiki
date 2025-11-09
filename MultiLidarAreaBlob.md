@@ -15,11 +15,13 @@ Features:
 
 ## Usage
 
+1. Open the AnalyseLidar scene in the State Machine Interface.
 <img width="205" height="198" alt="image" src="https://github.com/user-attachments/assets/0eae79c9-6e81-4496-8e98-9cd83ed60ad9" />
-
-1. Connect a Lidar Hokuyo sensor with ethernet to your computer.
-2. Put the right IP address in the Lidar CHOP.
-3. Add the lidar chop to the Lidar Chop parameter in the Sensors Interface.
+2. Go to the output tab and open the desired output on your desired monitor.
+3. Connect a Lidar Hokuyo sensor with ethernet to your computer.
+4. Put the right IP address in the Lidar CHOP.
+5. Got to the sensors tab to setup the MultiLidarAreaBlob Module.
+6. Add the lidar chop to the Lidar Chop parameter in the Sensors Interface.
 <img width="407" height="198" alt="image" src="https://github.com/user-attachments/assets/e2daf9f4-e79c-408c-8de7-c19b6ac424af" />
 
 4. Ensure the Active toggle is enabled and Debug disabled.
