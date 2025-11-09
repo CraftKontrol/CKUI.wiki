@@ -28,9 +28,20 @@ Features:
 4. Ensure the Active toggle is enabled and Debug disabled.
 <img width="402" height="183" alt="image" src="https://github.com/user-attachments/assets/499a7d72-0bf0-41a2-9a78-84611c97331f" />
 
-5. Adjust the Area Scale MW and MH to fit your area size in world units (meters).
+5. Adjust the Area Scale to fit your area size in world units (meters).
 6. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
-7. Adjust the correction to fit the 
+7. Once yout setup is done, use the Render Scale Multiplicator to fit manually the scale of the rendered area
+8. Adjust the correction to fit the lidar data and the monitored area if needed.
+9. Open the LidarWaterDrips scene in the State Machine Interface to see the blob detection in action.
+
+## Troubleshooting
+- Ensure the Lidar sensors are properly connected and powered on.
+- Ensure the Area Scale corresponds to your monitored area size.
+- Ensure the Sensors positions and rotations match the physical placement of the lidars.
+- Ensure there are no obstructions between the Lidars and the monitored area.
+- Ensure the lidars are properly aligned in all axis and stabilized to avoid data inconsistencies.
+- Ensure the parameters in the Sensors tab are properly configured for your setup.
+
 ## Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
