@@ -16,7 +16,7 @@ Features:
 1. Connect a Lidar Hokuyo sensor with ethernet to your computer.
 2. Put the right IP address in the Lidar CHOP.
 3. Add the lidar chop to the Lidar Chop parameter in the Sensors list.
-<img width="1113" height="452" alt="image" src="https://github.com/user-attachments/assets/f5917611-fe8c-49c1-ac63-78d2f846a75c" />
+<img width="1080" height="440" alt="image" src="https://github.com/user-attachments/assets/f5917611-fe8c-49c1-ac63-78d2f846a75c" />
 
 ## Parameters
 | Parameter | Type | Description |
