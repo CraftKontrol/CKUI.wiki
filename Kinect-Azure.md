@@ -13,7 +13,7 @@ Features:
 - Parameter change handling and device configuration
 - Real-time data processing and output
 
-#### Usage
+## Usage
 1. Connect the Kinect Azure device via Bluetooth using the Relay Address.
 2. Ensure the Active Device toggle is enabled to activate the Kinect Azure device.
 ![Enregistrement_Kinect_0](https://github.com/user-attachments/assets/2cf24c18-fc34-4f85-91fc-694336553960)
@@ -43,13 +43,13 @@ The Calibration page allows to adjust the position, rotation and scale of the Po
 > * it must be adjusted to define the area of interest for depth data cropping.
 ![Enregistrement_Kinect_2](https://github.com/user-attachments/assets/bfad6727-8152-4738-a453-4846deda73b5)
 
-#### Troubleshooting
+## Troubleshooting
 - Ensure the Kinect Azure device is properly connected and powered on.
 - Ensure the Bounding Box corresponds to your area of interest.
 - Ensure there are no obstructions between the Kinect Azure device and the tracked area.
 - Ensure there are no undesired objects inside the Bounding Box that could interfere with interactive features.
 
-#### Parameters
+## Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
 |Page|Setup| The current setup page. |

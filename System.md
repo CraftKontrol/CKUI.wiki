@@ -5,7 +5,7 @@
 This module is used in the CKLib UI system to handle the main State Machine.
 It manage content changes based on the current project state.
 
-#### Usage
+## Usage
 There is two main areas :
 
 
@@ -19,7 +19,7 @@ There is two main areas :
 > * Must be closed when not used to avoid performance drop.
 > * Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
-#### Troubleshooting
+## Troubleshooting
 - Ensure to identify the bottlenecks in the State Machine logic.
 - Verify for each Module the cooking time and memory usage.
 
