@@ -21,20 +21,20 @@ Features:
 2. Go to the output tab and open the desired output on your desired monitor.
 <img width="712" height="400" alt="image" src="https://github.com/user-attachments/assets/b033a586-5cfc-42a6-a9e2-1cbf1287dda3" />
 
-3. Connect a Lidar Hokuyo sensor with ethernet to your computer.
-> - Put the right IP address in the Lidar CHOP.
-> - Got to the sensors tab to setup the MultiLidarAreaBlob Module.
-> - Add the lidar chop to the Lidar Chop parameter in the Sensors Interface.
-<img width="407" height="198" alt="image" src="https://github.com/user-attachments/assets/e2daf9f4-e79c-408c-8de7-c19b6ac424af" />
-
+3. Go to the sensors tab to setup the MultiLidarAreaBlob Module.
 4. Ensure the Active toggle is enabled and Debug disabled.
 5. Adjust the Area Scale to fit your area size in world units (meters).
 <img width="402" height="183" alt="image" src="https://github.com/user-attachments/assets/499a7d72-0bf0-41a2-9a78-84611c97331f" />
 
-6. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
-7. Once yout setup is done, use the Render Scale Multiplicator to fit manually the scale of the rendered area
-8. Adjust the correction to fit the lidar data and the monitored area if needed.
-9. Open the LidarWaterDrips scene in the State Machine Interface to see the blob detection in action.
+6. Connect a Lidar Hokuyo sensor with ethernet to your computer.
+> - Put the right IP address in the Lidar CHOP.
+> - Add the lidar chop to the Lidar Chop parameter in the Sensors Interface.
+<img width="407" height="198" alt="image" src="https://github.com/user-attachments/assets/e2daf9f4-e79c-408c-8de7-c19b6ac424af" />
+
+7. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
+8. Once yout setup is done, use the Render Scale Multiplicator to fit manually the scale of the rendered area
+9. Adjust the correction to fit the lidar data and the monitored area if needed.
+
 
 ## Troubleshooting
 - Ensure the Lidar sensors are properly connected and powered on.
