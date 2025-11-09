@@ -11,8 +11,9 @@ Features:
 - Blob detection and tracking
 - Viewer for debugging and visualization
 
+#### Usage
 
-## Parameters
+#### Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
 |Mainarea|Header||
