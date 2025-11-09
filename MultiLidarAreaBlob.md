@@ -30,6 +30,7 @@ Features:
 4. Ensure the Active toggle is enabled and Debug disabled.
 5. Adjust the Area Scale to fit your area size in world units (meters).
 <img width="402" height="183" alt="image" src="https://github.com/user-attachments/assets/499a7d72-0bf0-41a2-9a78-84611c97331f" />
+
 6. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
 7. Once yout setup is done, use the Render Scale Multiplicator to fit manually the scale of the rendered area
 8. Adjust the correction to fit the lidar data and the monitored area if needed.
