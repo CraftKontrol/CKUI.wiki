@@ -18,6 +18,7 @@ Features:
 1. Connect a Lidar Hokuyo sensor with ethernet to your computer.
 2. Put the right IP address in the Lidar CHOP.
 3. Add the lidar chop to the Lidar Chop parameter in the Sensors Interface.
+<img width="407" height="198" alt="image" src="https://github.com/user-attachments/assets/e2daf9f4-e79c-408c-8de7-c19b6ac424af" />
 
 4. Ensure the Active toggle is enabled and Debug disabled.
 5. Adjust the Area Scale MW and MH to fit your area size in world units (meters).
