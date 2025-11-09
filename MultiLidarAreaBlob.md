@@ -35,7 +35,10 @@ Features:
 8. Once yout setup is done:
 > - use the Render Scale Multiplicator to fit manually the scale of the rendered area
 > - Adjust the correction to fit the lidar data and the monitored area if needed.
-![20251109-1554-00 8715491](https://github.com/user-attachments/assets/20c5ee2b-1181-430d-9894-174338c3f5b1)
+
+!https://github.com/user-attachments/assets/83e76fa2-eb30-4b83-8d0d-19737660089f
+
+
 
 
 
