@@ -11,13 +11,18 @@ Features:
 - Blob detection and tracking
 - Viewer for debugging and visualization
 
+<img width="960" height="420" alt="image" src="https://github.com/user-attachments/assets/f5917611-fe8c-49c1-ac63-78d2f846a75c" />
+
 ## Usage
 
 1. Connect a Lidar Hokuyo sensor with ethernet to your computer.
 2. Put the right IP address in the Lidar CHOP.
-3. Add the lidar chop to the Lidar Chop parameter in the Sensors list.
-<img width="1080" height="440" alt="image" src="https://github.com/user-attachments/assets/f5917611-fe8c-49c1-ac63-78d2f846a75c" />
+3. Add the lidar chop to the Lidar Chop parameter in the Sensors Interface.
 
+4. Ensure the Active toggle is enabled and Debug disabled.
+5. Adjust the Area Scale MW and MH to fit your area size in world units (meters).
+6. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
+7. Adjust the correction to fit the 
 ## Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
