@@ -34,10 +34,8 @@ Features:
 7. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
 8. Once yout setup is done:
 > - use the Render Scale Multiplicator to fit manually the scale of the rendered area
-> - Adjust the correction to fit the lidar data and the monitored area if needed.
+> - Adjust the correction to fit the exact detected data and the monitored area if needed.
 ![Enregistrement_lidar2](https://github.com/user-attachments/assets/e3b17987-f382-413a-a9ef-75e56064585c)
-
-
 
 
 ## Troubleshooting
