@@ -32,8 +32,8 @@ Features:
 <img width="407" height="198" alt="image" src="https://github.com/user-attachments/assets/e2daf9f4-e79c-408c-8de7-c19b6ac424af" />
 
 7. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
-8. Once yout setup is done, use the Render Scale Multiplicator to fit manually the scale of the rendered area
-9. Adjust the correction to fit the lidar data and the monitored area if needed.
+> - Once yout setup is done, use the Render Scale Multiplicator to fit manually the scale of the rendered area.
+> - Adjust the correction to fit the lidar data and the monitored area if needed.
 
 
 ## Troubleshooting
