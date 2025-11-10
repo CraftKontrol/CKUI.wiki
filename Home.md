@@ -49,7 +49,7 @@ You can adjust settings, manage content, and configure input devices specific to
 
 Go to the Output tab in the main interface.
 From there, you can select the desired projector / monitor output.
-Refer to the Output module documentation: 
+> note: Refer to the Output module documentation: 
 [Output](https://github.com/CraftKontrol/CKUI/wiki/Output).
 
 
