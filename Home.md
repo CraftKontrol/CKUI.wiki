@@ -56,7 +56,7 @@ From there, you can select the desired projector / monitor output.
 
 
 ## Troobleshooting
-If you encounter any issues while using the CKUI System, refer to the troubleshooting section of the documentation.
+If you encounter any issues while using the CKUI System, refer to the troubleshooting sections inside each module documentation.
 Here are some common problems and their solutions:
 - **the monitor is black:** Check the power supply and connections. Turn on the computer.
 - **the projector is black:** Go to the Output tab and ensure the correct projector output is selected and opened.
