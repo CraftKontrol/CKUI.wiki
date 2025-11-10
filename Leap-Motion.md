@@ -12,15 +12,15 @@ It allows to manage the Leap Motion sensor and retrieve hand tracking data for i
 ## Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
-|Activedevice|Toggle||
-|Debug|Menu||
-|Positionx|XYZ||
-|Positiony|XYZ||
-|Positionz|XYZ||
-|Rotationx|XYZ||
-|Rotationy|XYZ||
-|Rotationz|XYZ||
-|Scalex|XYZ||
-|Scaley|XYZ||
-|Scalez|XYZ||
-|Mirrorx|Toggle||
+|Activedevice|Toggle|Indicates whether the Leap Motion device is active. |
+|Debug|Menu| Enables or disables debug mode for the Leap Motion input. |
+|Positionx|XYZ| The X coordinate of the Leap Motion device's position. |
+|Positiony|XYZ| The Y coordinate of the Leap Motion device's position. |
+|Positionz|XYZ| The Z coordinate of the Leap Motion device's position. |
+|Rotationx|XYZ| The rotation around the X axis of the Leap Motion device. |
+|Rotationy|XYZ| The rotation around the Y axis of the Leap Motion device. |
+|Rotationz|XYZ| The rotation around the Z axis of the Leap Motion device. |
+|Scalex|XYZ| The scale factor along the X axis of the Leap Motion device. |
+|Scaley|XYZ| The scale factor along the Y axis of the Leap Motion device. |
+|Scalez|XYZ| The scale factor along the Z axis of the Leap Motion device. |
+|Mirrorx|Toggle| Indicates whether the Leap Motion device's X axis is mirrored. |
