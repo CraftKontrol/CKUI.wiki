@@ -12,13 +12,18 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 
 ## Modules
 
+- [**UI**](https://github.com/CraftKontrol/CKUI/wiki/UI) - User interface module for interactive controls and displays
 - [**ContentManager**](https://github.com/CraftKontrol/CKUI/wiki/Content-Manager) - Module for managing and organizing content within the CKUI system
+- [**System**](https://github.com/CraftKontrol/CKUI/wiki/System) - Core system module for fundamental CKUI operations
 - [**Output**](https://github.com/CraftKontrol/CKUI/wiki/Output) - Module for handling output configuration and display management
 - [**Rendering**](https://github.com/CraftKontrol/CKUI/wiki/Rendering) - Module for rendering pipeline and visual output processing
 - [**Sensors**](https://github.com/CraftKontrol/CKUI/wiki/Sensors) - Module for sensor input integration and data processing
 > - [**Kinect Azure**](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure) - Module for Kinect Azure integration and data processing
-- [**System**](https://github.com/CraftKontrol/CKUI/wiki/System) - Core system module for fundamental CKUI operations
-- [**UI**](https://github.com/CraftKontrol/CKUI/wiki/UI) - User interface module for interactive controls and displays
+> - [**Multi Lidar**](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob) - Module for Multi Lidar sensor integration and data processing
+> - [**Leap Motion**](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion) - Module for Leap Motion sensor integration and data processing
+
+
+
 
 ## Getting Started
 
