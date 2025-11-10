@@ -45,9 +45,9 @@ Once a scene is selected from the main interface, the properies tab will display
 You can adjust settings, manage content, and configure input devices specific to the selected scene.
 
 ### Open on a projector / Monitor
-Go to the Output tab in the main interface.
 ![Enregistrement_Kinect_3](https://github.com/user-attachments/assets/02335f65-cd30-4e74-b936-0401efed8acf)
 
+Go to the Output tab in the main interface.
 From there, you can select the desired projector / monitor output.
 Refer to the Output module documentation: 
 [Output](https://github.com/CraftKontrol/CKUI/wiki/Output).
