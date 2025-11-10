@@ -53,14 +53,18 @@ From there, you can select the desired projector / monitor output.
 [Output](https://github.com/CraftKontrol/CKUI/wiki/Output).
 
 
+
+
 ## Troobleshooting
 If you encounter any issues while using the CKUI System, refer to the troubleshooting section of the documentation.
 Here are some common problems and their solutions:
 - **the monitor is black:** Check the power supply and connections. Turn on the computer.
+- **the projector is black:** Go to the Output tab and ensure the correct projector output is selected and opened.
 - **the Kinect is not detected:** Ensure that the Kinect device is properly connected and powered on.
 - **the Leap Motion is not detected:** Ensure that the Leap Motion device is properly connected and powered on.
 - **lidar sensors are not detected:** Ensure that the Lidar devices are properly connected and powered on.
 - **performance issues:** Close unnecessary applications and processes to free up system resources.
+
 
 
 
