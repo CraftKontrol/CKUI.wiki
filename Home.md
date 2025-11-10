@@ -41,5 +41,27 @@ All CKUI modules appear on the top menu bar for easy access.
 ### Scene Selection
 ![Enregistrement_sceneselection](https://github.com/user-attachments/assets/57b96a7a-3a7d-4d8c-9442-1755d3a3abfd)
 
+Once a scene is selected from the main interface, the properies tab will display the relevant parameters for that scene.
+You can adjust settings, manage content, and configure input devices specific to the selected scene.
+
+### Open on a projector / Monitor
+Go to the Output tab in the main interface.
+From there, you can select the desired output display for your project.
+![Enregistrement_Kinect_3](https://github.com/user-attachments/assets/02335f65-cd30-4e74-b936-0401efed8acf)
+
+Refer to the Output module documentation: 
+[Output](https://github.com/CraftKontrol/CKUI/wiki/Output).
+
+
+## Troobleshooting
+If you encounter any issues while using the CKUI System, refer to the troubleshooting section of the documentation.
+Here are some common problems and their solutions:
+- **the monitor is black** Check the power supply and connections. Turn on the computer.
+- **the Kinect is not detected** Ensure that the Kinect device is properly connected and powered on.
+- **the Leap Motion is not detected** Ensure that the Leap Motion device is properly connected and powered on.
+- **Lidar sensors are not detected** Ensure that the Lidar devices are properly connected and powered on.
+- **performance issues** Close unnecessary applications and processes to free up system resources.
+
+
 
 
