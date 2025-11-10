@@ -35,9 +35,10 @@ The main interface of the CKUI System provides access to all modules and setting
 From here, you can configure your project, manage content, and set up input devices.
 It automatically adapts to the components added to the project.
 All CKUI modules appear on the top menu bar for easy access.
+> note: the Perform tab is used to switch to a clean performance mode, hiding all UI elements for a maximum performance.
 
 ### Scene Selection
 ![20251110-1308-17 4302777](https://github.com/user-attachments/assets/3a10bd3e-58e5-47d5-b663-bbf869c7e033)
 
 
-> note: the Perform tab is used to switch to a clean performance mode, hiding all UI elements for a maximum performance.
+
