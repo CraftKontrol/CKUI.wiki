@@ -18,9 +18,9 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 - [**Output**](https://github.com/CraftKontrol/CKUI/wiki/Output) - Module for handling output configuration and display management
 - [**Rendering**](https://github.com/CraftKontrol/CKUI/wiki/Rendering) - Module for rendering pipeline and visual output processing
 - [**Sensors**](https://github.com/CraftKontrol/CKUI/wiki/Sensors) - Module for sensor input integration and data processing
-> - [**Kinect Azure**](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure) - Module for Kinect Azure integration and data processing
-> - [**Multi Lidar**](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob) - Module for Multi Lidar sensor integration and data processing
-> - [**Leap Motion**](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion) - Module for Leap Motion sensor integration and data processing
+> - [**Kinect Azure**](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure) - Module for Kinect Azure integration
+> - [**Multi Lidar**](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob) - Module for Multi Lidar sensor integration
+> - [**Leap Motion**](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion) - Module for Leap Motion sensor integration
 
 
 
@@ -56,11 +56,11 @@ Refer to the Output module documentation:
 ## Troobleshooting
 If you encounter any issues while using the CKUI System, refer to the troubleshooting section of the documentation.
 Here are some common problems and their solutions:
-- **the monitor is black** Check the power supply and connections. Turn on the computer.
-- **the Kinect is not detected** Ensure that the Kinect device is properly connected and powered on.
-- **the Leap Motion is not detected** Ensure that the Leap Motion device is properly connected and powered on.
-- **Lidar sensors are not detected** Ensure that the Lidar devices are properly connected and powered on.
-- **performance issues** Close unnecessary applications and processes to free up system resources.
+- **the monitor is black:** Check the power supply and connections. Turn on the computer.
+- **the Kinect is not detected:** Ensure that the Kinect device is properly connected and powered on.
+- **the Leap Motion is not detected:** Ensure that the Leap Motion device is properly connected and powered on.
+- **lidar sensors are not detected:** Ensure that the Lidar devices are properly connected and powered on.
+- **performance issues:** Close unnecessary applications and processes to free up system resources.
 
 
 
