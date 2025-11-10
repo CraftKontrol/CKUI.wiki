@@ -28,7 +28,8 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 ## Getting Started
 
 ### Main Interface
-<img width="720" height="360" alt="CKUI Main" src="https://github.com/user-attachments/assets/b00e7ee0-f6af-4a0b-976a-27dfccc8ed04" />
+![Enregistrement_main](https://github.com/user-attachments/assets/516aabff-1d32-496f-992c-2363910eee2b)
+
 
 
 The main interface of the CKUI System provides access to all modules and settings.
@@ -38,9 +39,7 @@ All CKUI modules appear on the top menu bar for easy access.
 > note: the Perform tab is used to switch to a clean performance mode, hiding all UI elements for a maximum performance.
 
 ### Scene Selection
-![20251110-1308-17 4302777](https://github.com/user-attachments/assets/3a10bd3e-58e5-47d5-b663-bbf869c7e033)
+![Enregistrement_sceneselection](https://github.com/user-attachments/assets/57b96a7a-3a7d-4d8c-9442-1755d3a3abfd)
 
-### Navigation
-![20251110-1310-48 4172413](https://github.com/user-attachments/assets/5d7bab65-b581-4956-be86-014a91a5cfd5)
 
 
