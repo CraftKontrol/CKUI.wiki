@@ -12,9 +12,14 @@ It allows to manage the Leap Motion sensor and retrieve hand tracking data for i
 3. Ensure the debug mode is set to input to visualize the tracking data.
 <img width="393" height="162" alt="image" src="https://github.com/user-attachments/assets/6af3bd40-7910-4022-b0a7-ccde4c882bbd" />
 
+4. Adjust the Position, Rotation, and Scale parameters as needed to fit the rendering space.
+5. Use the Mirrorx parameter to mirror the X axis if required by your application.
 
-
-
+## Troubleshooting
+- Ensure the Leap Motion sensor is properly connected and recognized by your computer.
+- Ensure the Activedevice parameter is enabled.
+- Ensure there are no obstructions in front of the Leap Motion sensor.  
+- Ensure the Leap Motion software is installed and up to date.
 
 ## Parameters
 | Parameter | Type | Description |
