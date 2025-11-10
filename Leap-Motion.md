@@ -10,6 +10,7 @@ It allows to manage the Leap Motion sensor and retrieve hand tracking data for i
 1. Connect the Leap Motion sensor to your computer.
 2. Ensure the Activedevice parameter is set to enable.
 3. Ensure the debug mode is set to input to visualize the tracking data.
+<img width="393" height="162" alt="image" src="https://github.com/user-attachments/assets/6af3bd40-7910-4022-b0a7-ccde4c882bbd" />
 
 
 
