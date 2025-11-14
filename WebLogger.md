@@ -5,5 +5,10 @@ This module is used in the CKLib UI system to provide a web-based logger interfa
 It needs the Project Manager module to provide the IP address information and Logger.
 
 ## Usage
+
+<img width="900" height="512" alt="image" src="https://github.com/user-attachments/assets/633717fa-ded5-4ab9-b796-8e0c389a5bc9" />
+
 The WebLogger module can be accessed via a web browser on any device connected to the same local network as the TouchDesigner instance running the CKLib UI system.
-<img width="981" height="533" alt="image" src="https://github.com/user-attachments/assets/633717fa-ded5-4ab9-b796-8e0c389a5bc9" />
+
+To access the WebLogger, open a web browser and go to the computer IP address followed by the specified Port number (default is 10980).
+> For example: `http://192.168.1.100:10980`
