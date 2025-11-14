@@ -1,4 +1,4 @@
-# Project Manager Module
+# CKLib UI Project Manager Module
 ## Version 1.021
 ### Author: Arnaud Cassone © Artcraft Visuals
 It's a TouchDesigner project configurator tool that helps manage project dependencies, configurations, and repositories. 
