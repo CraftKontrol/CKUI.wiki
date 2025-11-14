@@ -1,4 +1,4 @@
-﻿# CKLIB UI Sensors Module
+﻿# CKLib UI Sensors Module
 ## Version 1.019
 ### Author: Arnaud Cassone © Artcraft Visuals
 
