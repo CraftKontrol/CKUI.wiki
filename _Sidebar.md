@@ -1,10 +1,12 @@
 ## CKUI
 ### [Home](https://github.com/CraftKontrol/CKUI/wiki/Home)
+### [Project Manager](https://github.com/CraftKontrol/CKUI/wiki/ProjectManager)
 ### [UI](https://github.com/CraftKontrol/CKUI/wiki/UI)
 ### [System](https://github.com/CraftKontrol/CKUI/wiki/System)
 ### [Content Manager](https://github.com/CraftKontrol/CKUI/wiki/Content-Manager)
 ### [Output](https://github.com/CraftKontrol/CKUI/wiki/Output)
 ### [Rendering](https://github.com/CraftKontrol/CKUI/wiki/Rendering)
+### [WebLogger](https://github.com/CraftKontrol/CKUI/wiki/WebLogger)
 ### [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors)
 > ### [Kinect Azure](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure)
 > ### [Multi Lidar](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
