@@ -12,3 +12,18 @@ The WebLogger module can be accessed via a web browser on any device connected t
 
 To access the WebLogger, open a web browser and go to the computer IP address followed by the specified Port number (default is 10980).
 > For example: `http://192.168.1.100:10980`
+
+The WebLogger interface provides real-time monitoring of various performance metrics, including:
+- Frame Rate (FPS)
+- drop frames
+- Gpu Usage
+- CPU Usage
+- Ip addresses
+
+It also displays detailed logs of TouchDesigner operations, allowing to see the last actions and events that occurred.
+
+## Parameters
+| Parameter | Type | Description |
+|----------------------|------|---------------------------------|
+|Active|Toggle| indicates whether the WebLogger is active. |
+|Port|Int| specifies the port number on which the WebLogger listens. |
