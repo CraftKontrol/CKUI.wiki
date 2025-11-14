@@ -21,7 +21,7 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 > - [**Kinect Azure**](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure) - Module for Kinect Azure integration
 > - [**Multi Lidar**](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob) - Module for Multi Lidar sensor integration
 > - [**Leap Motion**](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion) - Module for Leap Motion sensor integration
-
+    
 
 
 
@@ -56,7 +56,7 @@ From there, you can select the desired projector / monitor output.
 
 
 ## Troobleshooting
-If you encounter any issues while using the CKUI System, refer to the troubleshooting sections inside each module documentation.
+If you encounter any issues while using the CKUI System, refer to the troubleshooting sections inside each module documentation.    
 Here are some common problems and their solutions:
 - **the monitor is black:** Check the power supply and connections. Turn on the computer.
 - **the projector is black:** Go to the Output tab and ensure the correct projector output is selected and opened.
