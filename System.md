@@ -15,7 +15,8 @@ This is the core System module of the CKLib UI system.
 There is two main areas :
 
 
-<img width="1080" height="512" alt="Debug CKUI" src="https://github.com/user-attachments/assets/6aa7ca55-e45a-45f0-a1f1-c1c6c3f569de" />
+<img width="971" height="543" alt="image" src="https://github.com/user-attachments/assets/9690cb48-1922-483a-ae4e-e74011bab101" />
+
 
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
