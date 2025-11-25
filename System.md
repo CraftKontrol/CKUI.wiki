@@ -30,9 +30,17 @@ It also has a config file area and a help button to open the Wiki.
 
 <img width="172" height="254" alt="image" src="https://github.com/user-attachments/assets/388698a8-aade-42ac-b384-f2d370162b4e" />
 
-The config Dialog
+> When clicked on the Open Config button, it opens the Config dialog.
+
+## The config Dialog
+The config dialog is used to setup the saving / loading functionalities of the CKUI System modules.
 
 <img width="331" height="487" alt="image" src="https://github.com/user-attachments/assets/cc7e7f3b-3a92-49fb-a2ac-facfbc026ea8" />
+
+* The left part is used to manually load a module configuration from the config.json file.
+* The right part is used to automatically load a module on startup based on json settings.
+* The Save Config button is used to save the current module parameters to the config.json file. It will also create a backup of the config file in the backup folder.
+
 
 
 ## Troubleshooting
