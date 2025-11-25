@@ -22,6 +22,7 @@ It comes with a beat detection based on tap tempo, allowing synchronization of a
 
 It provides real-time audio analysis visualisations, like frequencies, volume levels, phase etc...
 
+<img width="308" height="405" alt="image" src="https://github.com/user-attachments/assets/dd5ca4c2-be26-412b-ada4-5107065daa39" />
 
 
 ## Parameters
