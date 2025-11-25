@@ -32,8 +32,11 @@ It also has a config file area and a help button to open the Wiki.
 
 > When clicked on the Open Config button, it opens the Config dialog.
 
-## The config Dialog
-The config dialog is used to setup the saving / loading functionalities of the CKUI System modules.
+## The Config Dialog
+The Config Dialog is used to setup the saving / loading functionalities of the CKUI System modules from the config.json file.
+* The config json is located on the root folder of the Touchdesigner project.
+* It is automatically created when the Project Manager module is used for the first time.
+
 
 <img width="331" height="487" alt="image" src="https://github.com/user-attachments/assets/cc7e7f3b-3a92-49fb-a2ac-facfbc026ea8" />
 
