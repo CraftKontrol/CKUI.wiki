@@ -1,4 +1,4 @@
-# CKLib UI StereoEngine Module
+# CKLib UI Stereo Engine Module
 ## Version 1.003
 ### Author: Arnaud Cassone © Artcraft Visuals
 
