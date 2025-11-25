@@ -3,7 +3,9 @@
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 This module is used in the CKLib UI system to manage content elements.
-It provides functionality to launch scenes dynamically.
+It provides functionality to launch scenes dynamically with cooking optimizations.
+It looks inside the scene for specific tagged nodes to control their active state and reset them when the scene is launched.
+It also manage textures GPU memory by reducing the resolution to 1x1 when not active.
 
 ## Parameters
 | Parameter | Type | Description |
