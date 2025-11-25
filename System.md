@@ -13,7 +13,10 @@ This is the core System module of the CKLib UI system.
 
 ## Usage
 There is two main areas : The State Machine and the System Tab.
-
+* The System tab on the top menu is used to debug realtime CPU / GPU / Memory consumption and states.
+> * This allows to monitor the current project performance and states.
+> * Must be closed when not used to avoid performance drop.
+> * Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
 <img width="971" height="543" alt="image" src="https://github.com/user-attachments/assets/9690cb48-1922-483a-ae4e-e74011bab101" />
 
@@ -25,10 +28,7 @@ There is two main areas : The State Machine and the System Tab.
 
 
 
-* The System tab on the top menu is used to debug realtime CPU / GPU / Memory consumption and states.
-> * This allows to monitor the current project performance and states.
-> * Must be closed when not used to avoid performance drop.
-> * Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
+
 
 ## Troubleshooting
 - Ensure to identify the bottlenecks in the State Machine logic.
