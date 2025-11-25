@@ -21,7 +21,8 @@ There is two main areas : The State Machine and the System Tab.
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
 
-<img width="208" height="914" alt="image" src="https://github.com/user-attachments/assets/b1945e91-470d-4ab1-96a2-6573aa5644f9" />
+<img width="174" height="404" alt="image" src="https://github.com/user-attachments/assets/9617c925-6668-425a-8952-d2046e469c4a" />
+
 
 
 * The System tab on the top menu is used to debug realtime CPU / GPU / Memory consumption and states.
