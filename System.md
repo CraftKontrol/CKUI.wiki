@@ -2,8 +2,14 @@
 ## Version 1.004
 ### Author: Arnaud Cassone © Artcraft Visuals
 
-This module is used in the CKLib UI system to handle the main State Machine.
-It manage content changes based on the current project state.
+This is the core System module of the CKLib UI system.
+- It manages all modules and provides saving / loading functionalities for the CKUI modules.
+- It uses the config.json file to store and retrieve settings.
+- It saves and loads module parameters based on user-defined settings.
+- It saves a backup of the config file in the backup folder.
+- It manages a State Machine to handle different system states.
+- It takes changes based on the current project state on the modules.
+
 
 ## Usage
 There is two main areas :
