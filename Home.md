@@ -23,7 +23,8 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 > - [**Kinect Azure**](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure) - Module for Kinect Azure integration
 > - [**Multi Lidar**](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob) - Module for Multi Lidar sensor integration
 > - [**Leap Motion**](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion) - Module for Leap Motion sensor integration
-    
+- [**Audio**](https://github.com/CraftKontrol/CKUI/wiki/Audio) - Module for audio input and processing
+> - [**StereoEngine**](https://github.com/CraftKontrol/CKUI/wiki/Stereo-Engine) - Module for threading stereo audio processing
 
 
 
