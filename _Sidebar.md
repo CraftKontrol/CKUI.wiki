@@ -12,4 +12,4 @@
 > ### [Multi Lidar](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
 > ### [Leap Motion](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion)
 ### [Audio](https://github.com/CraftKontrol/CKUI/wiki/Audio)
-> ### [StereoEngine](https://github.com/CraftKontrol/CKUI/wiki/Stereo-Engine)
+> ### [Stereo Engine](https://github.com/CraftKontrol/CKUI/wiki/Stereo-Engine)
