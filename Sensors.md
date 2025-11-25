@@ -19,7 +19,7 @@ All CKLib UI Sensors Modules appear on the top menu bar for easy access.
 - [Kinect Azure](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure)
 - Orbbec Astra2
 - [Multi Lidar Area Blob](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
-- Leap Motion
+- [Leap Motion](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion)
 
 
 
