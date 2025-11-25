@@ -26,8 +26,13 @@ There is two main areas : The State Machine and the System Tab.
 
 <img width="174" height="404" alt="image" src="https://github.com/user-attachments/assets/9617c925-6668-425a-8952-d2046e469c4a" />
 
+It also has a config file area and a help button to open the Wiki.
 
+<img width="172" height="254" alt="image" src="https://github.com/user-attachments/assets/388698a8-aade-42ac-b384-f2d370162b4e" />
 
+The config Dialog
+
+<img width="331" height="487" alt="image" src="https://github.com/user-attachments/assets/cc7e7f3b-3a92-49fb-a2ac-facfbc026ea8" />
 
 
 ## Troubleshooting
