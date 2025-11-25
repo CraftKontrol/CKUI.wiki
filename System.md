@@ -12,7 +12,7 @@ This is the core System module of the CKLib UI system.
 
 
 ## Usage
-There is two main areas :
+There is two main areas : The State Machine and the System Tab.
 
 
 <img width="971" height="543" alt="image" src="https://github.com/user-attachments/assets/9690cb48-1922-483a-ae4e-e74011bab101" />
@@ -20,6 +20,9 @@ There is two main areas :
 
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
+
+<img width="208" height="914" alt="image" src="https://github.com/user-attachments/assets/b1945e91-470d-4ab1-96a2-6573aa5644f9" />
+
 
 * The System tab on the top menu is used to debug realtime CPU / GPU / Memory consumption and states.
 > * This allows to monitor the current project performance and states.
