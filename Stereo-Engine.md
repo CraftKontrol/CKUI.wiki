@@ -5,11 +5,16 @@
 This component is designed to handle stereo audio input and output within TouchDesigner.
 It utilizes a TD Engine component to run the stereo audio engine in a separate thread.
 The threaded approach helps to ensure smooth audio playback.
+<img width="810" height="483" alt="image" src="https://github.com/user-attachments/assets/209d79ce-b4c5-4580-8a0c-1fb5ac13cd5d" />
 
 The StereoEngine module provides a comprehensive interface for audio analysis, levelling and mixing.
+<img width="347" height="405" alt="image" src="https://github.com/user-attachments/assets/6976ecfb-3213-44eb-a75e-482c07fd01c1" />
+
 It includes parameters for selecting audio drivers and device, and fine tuning audio frequency bands.
+<img width="431" height="410" alt="image" src="https://github.com/user-attachments/assets/510dd9bb-9026-4ea1-8b8c-85cd74bb35b6" />
 
 It comes with a beat detection based on tap tempo, allowing synchronization of audio effects with any beats.
+<img width="433" height="194" alt="image" src="https://github.com/user-attachments/assets/41f2acec-fec8-4807-8a8c-46349cc631a4" />
 
 
 
