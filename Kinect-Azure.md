@@ -4,7 +4,7 @@
 All in One Kinect Azure Management for TouchDesigner.
 It handles device connection, parameter changes, data streaming and point cloud preview and visualization.
 It has a integrated bounding box system to crop the depth data.
-> note: This component does not require the sdk to be installed on the machine.
+> note: This component does not require the kinect sdk to be installed on the machine.
 
 Features:
 - Kinect Azure device connection management
