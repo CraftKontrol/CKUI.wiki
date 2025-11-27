@@ -3,6 +3,7 @@
 ### Author: Arnaud Cassone © Artcraft Visuals
 This module is used in the CKLib UI system to handle Leap Motion sensor inputs.
 It allows to manage the Leap Motion sensor and retrieve hand tracking data for interactive applications.
+> note: The Leap Motion sensor need a driver installed on the computer to work properly. [Leap Motion Driver](https://www.ultraleap.com/downloads/leap-motion-controller-2/)
 
 <img width="960" height="420" alt="image" src="https://github.com/user-attachments/assets/20b846fc-c7a6-4fd1-be88-14a7a96d8745" />
 
