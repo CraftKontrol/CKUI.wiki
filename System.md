@@ -27,7 +27,7 @@ There is two main areas : The State Machine and the System Tab.
 
 It also has a config file area and a help button to open the Wiki.
 
-![image of system state machine](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_FPS.png)
+![image of system FPS monitoring](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_FPS.png)
 
 > When clicked on the Open Config button, it opens the Config dialog.
 
@@ -36,7 +36,7 @@ The Config Dialog is used to setup the saving / loading functionalities of the C
 * The config json is located on the root folder of the Touchdesigner project.
 * It is automatically created when the Project Manager module is used for the first time.
 
-![image of system state machine](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Config_Dialog.png)
+![image of the config dialog](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Config_Dialog.png)
 
 * The left part is used to manually load a module configuration from the config.json file.
 * The right part is used to automatically load a module on startup based on json settings.
