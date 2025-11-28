@@ -31,7 +31,7 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 ## Getting Started
 
 ### Main Interface
-![Enregistrement_main](https://github.com/user-attachments/assets/516aabff-1d32-496f-992c-2363910eee2b)
+![Enregistrement_main](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Main_Interface.gif)
 
 
 
