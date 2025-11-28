@@ -47,8 +47,8 @@ All CKUI modules appear on the top menu bar for easy access.
 Once a scene is selected from the main interface, the properies tab will display the relevant parameters for that scene.
 You can adjust settings, manage content, and configure input devices specific to the selected scene.
 
-### Open on a projector / Monitor
-![Enregistrement_Kinect_3](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Scene_Selection.gif))
+### Open on a projector / monitor
+![video output monitor projector](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Scene_Selection.gif))
 
 Go to the Output tab in the main interface.
 From there, you can select the desired projector / monitor output.
