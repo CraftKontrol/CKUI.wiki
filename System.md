@@ -44,7 +44,30 @@ The Config Dialog is used to setup the saving / loading functionalities of the C
 * The right part is used to automatically load a module on startup based on json settings.
 * The Save Config button is used to save the current module parameters to the config.json file. It will also create a backup of the config file in the backup folder.
 
+The config.json file structure is the following:
+```json
+{
+    "Project": "project_name",
+    "ToolsPath": "path/to/libs",
+    "LogPath": "path/to/logs",
+    "TouchDesignerVersion": "current_version",
+    "Modules": {
+        "System": {
+            "Auto Load": true
+        },
+        // Other modules...
+    },
+    "Properties": {
+        "System": {
+            "parameter": value,
+            // Other System module settings
+        },
+        // Other modules...
+    }
+}
+```
 
+Each module section contains specific parameters that can be saved and loaded automatically. The `Modules` section controls which modules are loaded on startup, while the `Properties` section stores all module-specific settings and parameters.
 
 ## Troubleshooting
 - Ensure to identify the bottlenecks in the State Machine logic.
