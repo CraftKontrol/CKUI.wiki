@@ -18,8 +18,7 @@ There is two main areas : The State Machine and the System Tab.
 > * Must be closed when not used to avoid performance drop.
 > * Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
-<img width="971" height="543" alt="image" src="https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_Overview.png" />
-
+[image of system overview](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_Overview.png)
 
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
