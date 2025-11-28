@@ -31,7 +31,7 @@ Witch the 3 main pillars being Content, UI, and System, the CKUI System ensures 
 ## Getting Started
 
 ### Main Interface
-![Enregistrement_main](https://github.com/user-attachments/assets/516aabff-1d32-496f-992c-2363910eee2b)
+![video of interface overview topmenu](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Main_Interface.gif)
 
 
 
@@ -42,13 +42,13 @@ All CKUI modules appear on the top menu bar for easy access.
 > note: the Perform tab is used to switch to a clean performance mode, hiding all UI elements for a maximum performance.
 
 ### Scene Selection
-![Enregistrement_sceneselection](https://github.com/user-attachments/assets/57b96a7a-3a7d-4d8c-9442-1755d3a3abfd)
+![video of scenes selection](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Output_Module.gif))
 
 Once a scene is selected from the main interface, the properies tab will display the relevant parameters for that scene.
 You can adjust settings, manage content, and configure input devices specific to the selected scene.
 
-### Open on a projector / Monitor
-![Enregistrement_Kinect_3](https://github.com/user-attachments/assets/02335f65-cd30-4e74-b936-0401efed8acf)
+### Open on a projector / monitor
+![video of output monitor projector](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Scene_Selection.gif))
 
 Go to the Output tab in the main interface.
 From there, you can select the desired projector / monitor output.
