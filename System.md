@@ -18,17 +18,17 @@ There is two main areas : The State Machine and the System Tab.
 > * Must be closed when not used to avoid performance drop.
 > * Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
-<img width="971" height="543" alt="image" src="https://github.com/user-attachments/assets/9690cb48-1922-483a-ae4e-e74011bab101" />
+<img width="971" height="543" alt="image" src="https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_Overview.png" />
 
 
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
 
-<img width="174" height="404" alt="image" src="https://github.com/user-attachments/assets/9617c925-6668-425a-8952-d2046e469c4a" />
+<img width="174" height="404" alt="image" src="https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_StateMachine.png" />
 
 It also has a config file area and a help button to open the Wiki.
 
-<img width="172" height="254" alt="image" src="https://github.com/user-attachments/assets/388698a8-aade-42ac-b384-f2d370162b4e" />
+<img width="172" height="254" alt="image" src="https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_FPS.png" />
 
 > When clicked on the Open Config button, it opens the Config dialog.
 
@@ -38,7 +38,7 @@ The Config Dialog is used to setup the saving / loading functionalities of the C
 * It is automatically created when the Project Manager module is used for the first time.
 
 
-<img width="331" height="487" alt="image" src="https://github.com/user-attachments/assets/cc7e7f3b-3a92-49fb-a2ac-facfbc026ea8" />
+<img width="331" height="487" alt="image" src="https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Config_Dialog.png" />
 
 * The left part is used to manually load a module configuration from the config.json file.
 * The right part is used to automatically load a module on startup based on json settings.
