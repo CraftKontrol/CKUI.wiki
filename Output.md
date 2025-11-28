@@ -11,7 +11,7 @@ It Connects directly to the CKLib UI system for seamless integration.
 2. Configure the resolution, monitor, and other settings for each output window as needed.
 3. Press the Open toggle to activate the output window.
 
-![Enregistrement_Kinect_3](https://github.com/user-attachments/assets/02335f65-cd30-4e74-b936-0401efed8acf)
+![video of output monitor projector](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Scene_Selection.gif))
 
 
 #### Troubleshooting
