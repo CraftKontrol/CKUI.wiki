@@ -13,7 +13,7 @@ Features:
 
 <img width="960" height="420" alt="image" src="https://github.com/user-attachments/assets/f5917611-fe8c-49c1-ac63-78d2f846a75c" />
 
-## Usage
+## Usage & Calibration
 
 1. Open the AnalyseLidar scene in the State Machine Interface.
 <img width="205" height="198" alt="image" src="https://github.com/user-attachments/assets/0eae79c9-6e81-4496-8e98-9cd83ed60ad9" />
