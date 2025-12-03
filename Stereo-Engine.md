@@ -42,6 +42,10 @@ There is various real-time audio analysis visualisations, like frequencies, volu
 <br/><br/>
 
 
+## Troobleshooting
+- Make sure to select the correct audio drivers and devices in the parameters.
+- If you experience audio glitches or dropouts, try increasing the buffer size in the audio driver settings.
+- Ensure that no other applications are using the same audio devices simultaneously, as this can cause conflicts
 
 ## Parameters
 | Parameter | Type | Description |
