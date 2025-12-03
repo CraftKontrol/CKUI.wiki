@@ -3,26 +3,40 @@
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 This component is designed to handle stereo audio input and output within TouchDesigner.
-It utilizes a TD Engine component to run the stereo audio engine in a separate thread.
-The threaded approach helps to ensure smooth audio playback.
+* It utilizes a TD Engine component to run the stereo audio engine in a separate thread.
+* The threaded approach helps to ensure smooth audio playback.
 
 <img width="810" height="483" alt="image" src="https://github.com/user-attachments/assets/209d79ce-b4c5-4580-8a0c-1fb5ac13cd5d" />
+<br/><br/>
 
-It includes parameters for selecting audio drivers and devices for both microphone and line-in inputs, as well as audio file playback.
+It provides parameters for selecting audio drivers and devices for:
+- microphone
+- line-in inputs 
+- audio file playback
+- Output device
 
 <img width="347" height="405" alt="image" src="https://github.com/user-attachments/assets/6976ecfb-3213-44eb-a75e-482c07fd01c1" />
+<br/><br/>
 
-The StereoEngine module provides a comprehensive interface for audio analysis, levelling and mixing, and fine tuning audio frequency bands.
-
+The StereoEngine module gives a mixing interface to combine audio and manage output levels.
+    
 <img width="431" height="410" alt="image" src="https://github.com/user-attachments/assets/510dd9bb-9026-4ea1-8b8c-85cd74bb35b6" />
+<br/><br/>
 
-It comes with a beat detection based on tap tempo, allowing synchronization of audio effects with any beats.
+The Beat Detection module is based on two systems:
+- Tap Tempo Detection: allows manual tapping of the tempo to set the BPM.
+- Automatic Rhythm Detection: analyzes the audio input onto three frequency bands (low, mid, high) to detect beats.
 
 <img width="433" height="194" alt="image" src="https://github.com/user-attachments/assets/41f2acec-fec8-4807-8a8c-46349cc631a4" />
+<br/><br/>
 
-It provides real-time audio analysis visualisations, like frequencies, volume levels, phase etc...
+There is various real-time audio analysis visualisations, like frequencies, volume levels, phase etc...
+> note: Showing the audio analysis visualisations may impact performances.
+
 
 <img width="308" height="405" alt="image" src="https://github.com/user-attachments/assets/dd5ca4c2-be26-412b-ada4-5107065daa39" />
+<br/><br/>
+
 
 
 ## Parameters
