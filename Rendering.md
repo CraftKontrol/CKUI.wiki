@@ -1,5 +1,5 @@
 ﻿# CKLib UI Rendering Module
-## Version 1.005
+## Version 1.013
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 This module is used in the CKLib UI system to handle rendering settings.

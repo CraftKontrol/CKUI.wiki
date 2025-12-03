@@ -1,5 +1,5 @@
 # CKLib UI Audio Module
-## Version 1.032
+## Version 1.037
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 This module is used in the CKLib UI system to handle audio playback and input.

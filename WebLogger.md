@@ -1,5 +1,5 @@
 # CKLib UI WebLogger Module
-## Version 1.025
+## Version 1.032
 ### Author: Arnaud Cassone © Artcraft Visuals
 This module is used in the CKLib UI system to provide a web-based logger interface for monitoring TouchDesigner performance on the local network.
 It needs the Project Manager module to provide the IP address information and Logger.

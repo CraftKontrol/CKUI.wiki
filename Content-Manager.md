@@ -1,5 +1,5 @@
 # CKLib UI Content Manager Module
-## Version 1.012
+## Version 1.049
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 This module is used in the CKLib UI system to manage content elements.

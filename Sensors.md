@@ -1,5 +1,5 @@
 ﻿# CKLib UI Sensors Module
-## Version 1.019
+## Version 1.023
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 This module is used in the CKLib UI system to handle sensor inputs.

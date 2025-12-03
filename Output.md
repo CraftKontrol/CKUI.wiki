@@ -1,5 +1,5 @@
 ﻿# CKLib UI Output Module
-## Version 1.012
+## Version 1.017
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 This module is used in the CKLib UI system to handle output settings.
