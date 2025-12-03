@@ -2,7 +2,9 @@
 ## Version 1.003
 ### Author: Arnaud Cassone © Artcraft Visuals
 
-> CKUI > Audio > Stereo Engine
+## Navigation
+[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Audio](https://github.com/CraftKontrol/CKUI/wiki/Audio) > [Stereo Engine](https://github.com/CraftKontrol/CKUI/wiki/Stereo-Engine)
+
 
 This component is designed to handle stereo audio input and output within TouchDesigner.
 * It utilizes a TD Engine component to run the stereo audio engine in a separate thread.
