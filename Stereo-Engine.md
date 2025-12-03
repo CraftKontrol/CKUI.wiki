@@ -2,9 +2,12 @@
 ## Version 1.003
 ### Author: Arnaud Cassone © Artcraft Visuals
 
+> CKUI > Audio > Stereo Engine
+
 This component is designed to handle stereo audio input and output within TouchDesigner.
 * It utilizes a TD Engine component to run the stereo audio engine in a separate thread.
 * The threaded approach helps to ensure smooth audio playback.
+* It displays audio levels, frequency analysis, and beat detection in real-time.
 
 <img width="810" height="483" alt="image" src="https://github.com/user-attachments/assets/209d79ce-b4c5-4580-8a0c-1fb5ac13cd5d" />
 <br/><br/>
