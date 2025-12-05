@@ -2,6 +2,8 @@
 ## Version 1.043
 ### Author: Arnaud Cassone © Artcraft Visuals
 
+>[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [System](https://github.com/CraftKontrol/CKUI/wiki/System)
+
 This is the core System module of the CKLib UI system.
 - It manages all modules and provides saving / loading functionalities for the CKUI modules.
 - It uses the config.json file to store and retrieve settings.
@@ -19,15 +21,18 @@ There is two main areas : The State Machine and the System Tab.
 > * Check the CPU / GPU consumption of each Scenes / TOP / CHOP used in the content manager.
 
 ![image of system overview](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_Overview.png)
+<br/><br/>
 
 * The left part is used to setup the main State Machine logic.
 > it remains open on this fixed part of the UI.
 
 ![image of system state machine](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_StateMachine.png)
+<br/><br/>
 
 It also has a config file area and a help button to open the Wiki.
 
 ![image of system FPS monitoring](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_System_FPS.png)
+<br/><br/>
 
 > When clicked on the Open Config button, it opens the Config dialog.
 
@@ -37,6 +42,7 @@ The Config Dialog is used to setup the saving / loading functionalities of the C
 * It is automatically created when the Project Manager module is used for the first time.
 
 ![image of the config dialog](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Config_Dialog.png)
+<br/><br/>
 
 * The left part is used to manually load a module configuration from the config.json file.
 * The right part is used to automatically load a module on startup based on json settings.

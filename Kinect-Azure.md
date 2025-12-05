@@ -1,6 +1,9 @@
 # Kinect Azure In TOP
 ## Version 1.046
 ### Author: Arnaud Cassone © Artcraft Visuals
+
+>[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors) > [Kinect Azure](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure)
+
 All in One Kinect Azure Management for TouchDesigner.
 It handles device connection, parameter changes, data streaming and point cloud preview and visualization.
 It has a integrated bounding box system to crop the depth data.
@@ -17,8 +20,9 @@ Features:
 ## Usage
 1. Connect the Kinect Azure device via Bluetooth using the Relay Address.
 2. Ensure the Active Device toggle is enabled to activate the Kinect Azure device.
-![Enregistrement_Kinect_0](https://github.com/user-attachments/assets/2cf24c18-fc34-4f85-91fc-694336553960)
 
+![Kinect device activation](https://github.com/user-attachments/assets/2cf24c18-fc34-4f85-91fc-694336553960)
+<br/><br/>
 
 The Kinect tab is divided in two areas : Parameters and the Viewer.
 > * The Parameters area allows to configure the Kinect Azure device settings, streams, body tracking and calibration.
@@ -32,17 +36,24 @@ The Yellow box in the viewer represents the bounding box used for depth cropping
 Everthing outside of this box will be ignored in the depth data.
 
 3. Calibrate the Kinect Azure device using the Calibration page.
-<img width="402" height="406" alt="image" src="https://github.com/user-attachments/assets/8741dc4a-b4ed-4791-8722-29ff92eb01c3" />
+
+<img width="402" height="406" alt="Kinect calibration interface" src="https://github.com/user-attachments/assets/8741dc4a-b4ed-4791-8722-29ff92eb01c3" />
+<br/><br/>
 
 The Calibration page allows to adjust the position, rotation and scale of the Point Cloud and the Bounding Box separately.
 
 - Use the Transform settings to adjust the Point Cloud position, rotation and scale.
 > * it must be adjusted to match the physical position of the Kinect Azure device in the real world.
 > * The real world ground plane should align with the Bounding Box base.
-![Enregistrement_Kinect](https://github.com/user-attachments/assets/3a72339a-d589-4dff-a585-0f448e795c3f)
+
+![Kinect transform calibration](https://github.com/user-attachments/assets/3a72339a-d589-4dff-a585-0f448e795c3f)
+<br/><br/>
+
 - Use the Bounding Box settings to adjust the Bounding Box position, rotation and scale.
 > * it must be adjusted to define the area of interest for depth data cropping.
-![Enregistrement_Kinect_2](https://github.com/user-attachments/assets/bfad6727-8152-4738-a453-4846deda73b5)
+
+![Kinect bounding box calibration](https://github.com/user-attachments/assets/bfad6727-8152-4738-a453-4846deda73b5)
+<br/><br/>
 
 ## Troubleshooting
 - Ensure the Kinect Azure device is properly connected and powered on.

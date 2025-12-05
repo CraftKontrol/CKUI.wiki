@@ -2,11 +2,14 @@
 ## Version 1.013
 ### Author: Arnaud Cassone © Artcraft Visuals
 
+>[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Rendering](https://github.com/CraftKontrol/CKUI/wiki/Rendering)
+
 This module is used in the CKLib UI system to handle rendering settings.
 It allows to manage a single rendering context with different quality and performance settings.
 It connects directly to the CKLib UI system for seamless integration.
 
-<img width="860" height="512" alt="image" src="https://github.com/user-attachments/assets/6774e23f-21d3-49d1-b18b-6675900d3efc" />
+<img width="860" height="512" alt="Rendering module interface" src="https://github.com/user-attachments/assets/6774e23f-21d3-49d1-b18b-6675900d3efc" />
+<br/><br/>
 
 The rendering module provides parameters to adjust the main rendering and generic post processing effects settings.
 - The Render page allows to adjust the main rendering settings such as resolution, aspect ratio, antialiasing, pixelformat etc.

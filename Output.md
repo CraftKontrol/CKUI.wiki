@@ -2,6 +2,8 @@
 ## Version 1.017
 ### Author: Arnaud Cassone © Artcraft Visuals
 
+>[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Output](https://github.com/CraftKontrol/CKUI/wiki/Output)
+
 This module is used in the CKLib UI system to handle output settings.
 It allows to manage multiple output windows with different resolutions and settings.
 It Connects directly to the CKLib UI system for seamless integration.
@@ -11,8 +13,8 @@ It Connects directly to the CKLib UI system for seamless integration.
 2. Configure the resolution, monitor, and other settings for each output window as needed.
 3. Press the Open toggle to activate the output window.
 
-![video of output monitor projector](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Output_Module.gif))
-
+![video of output monitor projector](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Output_Module.gif)
+<br/><br/>
 
 #### Troubleshooting
 - Ensure that the monitors intended for output are properly connected and recognized by the system.

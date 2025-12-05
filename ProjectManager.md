@@ -1,6 +1,9 @@
 # CKLib UI Project Manager Module
 ## Version 1.021
 ### Author: Arnaud Cassone © Artcraft Visuals
+
+>[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Project Manager](https://github.com/CraftKontrol/CKUI/wiki/ProjectManager)
+
 It's a TouchDesigner project configurator tool that helps manage project dependencies, configurations, and repositories. 
 It provides an easy way to set up and maintain a TouchDesigner projects with the necessary packages and settings.
 

@@ -1,6 +1,9 @@
 # Multi Lidar Area Blob
 ## Version 1.022
 ### Author: Arnaud Cassone © Artcraft Visuals
+
+>[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors) > [Multi Lidar Area Blob](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
+
 Manage Multiple Lidars in One Area with Blob Detection in World Space.
 - It handles area blob detection in world space with multiple lidars.
 - It allows to manage the area size and lidars placement.
@@ -11,32 +14,42 @@ Features:
 - Blob detection and tracking
 - Viewer for debugging and visualization
 
-<img width="960" height="420" alt="image" src="https://github.com/user-attachments/assets/f5917611-fe8c-49c1-ac63-78d2f846a75c" />
+<img width="960" height="420" alt="Multi Lidar interface overview" src="https://github.com/user-attachments/assets/f5917611-fe8c-49c1-ac63-78d2f846a75c" />
+<br/><br/>
 
 ## Usage & Calibration
 
 1. Open the AnalyseLidar scene in the State Machine Interface.
-<img width="205" height="198" alt="image" src="https://github.com/user-attachments/assets/0eae79c9-6e81-4496-8e98-9cd83ed60ad9" />
+
+<img width="205" height="198" alt="AnalyseLidar scene selection" src="https://github.com/user-attachments/assets/0eae79c9-6e81-4496-8e98-9cd83ed60ad9" />
+<br/><br/>
 
 2. Go to the output tab and open the desired output on your desired monitor.
-<img width="712" height="400" alt="image" src="https://github.com/user-attachments/assets/b033a586-5cfc-42a6-a9e2-1cbf1287dda3" />
+
+<img width="712" height="400" alt="Output configuration interface" src="https://github.com/user-attachments/assets/b033a586-5cfc-42a6-a9e2-1cbf1287dda3" />
+<br/><br/>
 
 3. Go to the sensors tab to setup the MultiLidarAreaBlob Module.
 4. Ensure the Active toggle is enabled and Debug disabled.
 5. Adjust the Area Scale to fit your area size in world units (meters).
-<img width="402" height="183" alt="image" src="https://github.com/user-attachments/assets/499a7d72-0bf0-41a2-9a78-84611c97331f" />
+
+<img width="402" height="183" alt="Area scale configuration" src="https://github.com/user-attachments/assets/499a7d72-0bf0-41a2-9a78-84611c97331f" />
+<br/><br/>
 
 6. Connect a Lidar Hokuyo sensor with ethernet to your computer.
 > - Put the right IP address in the Lidar CHOP.
 > - Add the lidar chop to the Lidar Chop parameter in the Sensors Interface.
-<img width="407" height="198" alt="image" src="https://github.com/user-attachments/assets/e2daf9f4-e79c-408c-8de7-c19b6ac424af" />
+
+<img width="407" height="198" alt="Lidar sensor configuration" src="https://github.com/user-attachments/assets/e2daf9f4-e79c-408c-8de7-c19b6ac424af" />
+<br/><br/>
 
 7. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
 8. Once yout setup is done:
 > - use the Render Scale Multiplicator to fit manually the scale of the rendered area
 > - Adjust the correction to fit the exact detected data and the monitored area if needed.
-![Enregistrement_lidar2](https://github.com/user-attachments/assets/e3b17987-f382-413a-a9ef-75e56064585c)
 
+![Multi Lidar calibration process](https://github.com/user-attachments/assets/e3b17987-f382-413a-a9ef-75e56064585c)
+<br/><br/>
 
 ## Troubleshooting
 - Ensure the Lidar sensors are properly connected and powered on.
