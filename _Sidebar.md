@@ -1,7 +1,7 @@
 ## CKUI
 ### [Home](https://github.com/CraftKontrol/CKUI/wiki/Home)
 ### [Project Manager](https://github.com/CraftKontrol/CKUI/wiki/ProjectManager)
-### [UI](https://github.com/CraftKontrol/CKUI/wiki/UI)
+### [UI](https://github.com/CraftKontrol/CKUI/wiki/Ui)
 ### [System](https://github.com/CraftKontrol/CKUI/wiki/System)
 ### [Content Manager](https://github.com/CraftKontrol/CKUI/wiki/Content-Manager)
 ### [Output](https://github.com/CraftKontrol/CKUI/wiki/Output)
@@ -13,3 +13,4 @@
 > ### [Leap Motion](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion)
 ### [Audio](https://github.com/CraftKontrol/CKUI/wiki/Audio)
 > ### [Stereo Engine](https://github.com/CraftKontrol/CKUI/wiki/Stereo-Engine)
+### [External](https://github.com/CraftKontrol/CKUI/wiki/External)

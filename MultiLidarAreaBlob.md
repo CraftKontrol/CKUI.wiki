@@ -1,5 +1,5 @@
 # Multi Lidar Area Blob
-## Version 1.022
+## Version 1.025
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors) > [Multi Lidar Area Blob](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
@@ -44,7 +44,7 @@ Features:
 <br/><br/>
 
 7. Adjust each Sensor position and rotation to match the physical placement of the lidars in the real world.
-8. Once yout setup is done:
+8. Once your setup is done:
 > - use the Render Scale Multiplicator to fit manually the scale of the rendered area
 > - Adjust the correction to fit the exact detected data and the monitored area if needed.
 

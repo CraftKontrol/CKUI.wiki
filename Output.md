@@ -1,5 +1,5 @@
 ﻿# CKLib UI Output Module
-## Version 1.017
+## Version 1.019
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Output](https://github.com/CraftKontrol/CKUI/wiki/Output)
@@ -9,9 +9,11 @@ It allows to manage multiple output windows with different resolutions and setti
 It Connects directly to the CKLib UI system for seamless integration.
 
 #### Usage
-1. Ensure the topselect parameter is set to the desired TOP for output.
-2. Configure the resolution, monitor, and other settings for each output window as needed.
-3. Press the Open toggle to activate the output window.
+1. Add or remove outputs with the **+ / -** buttons of the *Output* sequence.
+2. Ensure the Topselect parameter is set to the desired TOP for output.
+3. Configure the resolution, monitor, and other settings for each output window as needed.
+4. Press the Open toggle to activate the output window.
+5. Turn NDI on to also send this output on the network, under the name set in Network Name.
 
 ![video of output monitor projector](https://github.com/CraftKontrol/CKUI/wiki/images/CKUI_Output_Module.gif)
 <br/><br/>
@@ -24,20 +26,24 @@ It Connects directly to the CKLib UI system for seamless integration.
 
 
 ## Parameters
+The outputs are a parameter sequence: each output has the same block of parameters, numbered from 0 (`Output0...`, `Output1...`).
+
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
-|Addnew|Pulse| Adds a new output window. |
-|Deletelast|Pulse| Deletes the last output window. |
-|Header1|Header| Output Window 1 |
-|Topselect1|TOP| The TOP to use for the output window. |
-|Resolution1w|WH| The width resolution for the output window. |
-|Resolution1h|WH| The height resolution for the output window. |
-|Monitor1|Int| The monitor to use for the output window. |
-|Fill1|Toggle| Indicates if the output window should be filled. |
-|Vsync1|Menu| The Vsync setting for the output window. |
-|Flip1|Menu| The flip setting for the output window. |
-|Flop1|Menu| The flop setting for the output window. |
-|Open1|Toggle| Indicates if the output window is open. |
+|Output|Sequence| Adds or removes outputs. |
+|Output0header|Header| Output number |
+|Output0topselect|TOP| The TOP to use for the output. |
+|Output0fill|Toggle| Fills the whole monitor. |
+|Output0vsync|Menu| Vsync: Off, On or Half-Fps. |
+|Output0flip|Menu| Flip: NoFlip, Flipx or Flipy. |
+|Output0flop|Menu| Flop: NoFlop, BottomLeft or TopLeft. |
+|Output0space|Header||
+|Output0resolutionw|WH| The width resolution of the output. |
+|Output0resolutionh|WH| The height resolution of the output. |
+|Output0monitor|Int| The monitor to use for the output window. |
+|Output0open|Toggle| Opens or closes the output window. |
+|Output0ndi|Toggle| Sends the output over NDI. |
+|Output0networkname|Str| NDI name seen on the network. |
 |----------------------|------|---------------------------------|
-|Header2|Header| Output Window 2 |
+|Output1header|Header| Next output, same parameters |
 etc..

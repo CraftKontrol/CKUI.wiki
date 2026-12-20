@@ -19,10 +19,10 @@ To access the WebLogger, open a web browser and go to the computer IP address fo
 
 The WebLogger interface provides real-time monitoring of various performance metrics, including:
 - Frame Rate (FPS)
-- drop frames
-- Gpu Usage
-- CPU Usage
-- Ip addresses
+- Frame time and dropped frames
+- GPU memory
+- CPU memory
+- IP addresses
 
 It also displays detailed logs of TouchDesigner operations, allowing to see the last actions and events that occurred.
 

@@ -1,5 +1,5 @@
 # CKLib UI Project Manager Module
-## Version 1.021
+## Version 1.041
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Project Manager](https://github.com/CraftKontrol/CKUI/wiki/ProjectManager)
@@ -12,11 +12,54 @@ It does the following:
 - Check for Logger installation paths / Set Logger path if not found
 - Check for config.json file / Create config.json file if not found
 - Check for gitignore file / Create gitignore file if not found
-- Check for git installation / Install git if not found
+- Check for the GitPython package / Install it with pip if not found (git itself must already be installed)
 - Check for libraries folder
 - Clone required libraries on demand
 - Show IP addresses for local network access
 - Check for WebLogger module installation
+- Set the TouchDesigner process priority to High (Windows)
+- Switch the Windows power plan to High performance
+
+## Performance
+Applied at startup (during Setup) and again whenever one of the two toggles on the **Performance** page changes.
+Both are **On** by default. An older ProjectManager.tox without these parameters still applies both at startup.
+
+- **High Process Priority**: TouchDesigner runs in the Windows *High* priority class, so it keeps its frame rate when another window has the focus. Off sets it back to *Normal*. *Realtime* is never used, it can freeze Windows.
+- **High Performance Power Plan**: switches Windows to the *High performance* power plan, so the CPU is not slowed down by power saving or background throttling. Off switches back to *Balanced*. The plan is machine-wide and **stays active after TouchDesigner closes**. If Windows hides the High performance plan (some Windows 11 installs), it is recreated automatically. Windows needs about 3 seconds for this change: it is done in the background and does not block TouchDesigner.
+  It also keeps the screen on, as an installation needs:
+  - screen switch-off, sleep and hibernate set to *Never* (mains and battery) on the active plan,
+  - screen saver disabled,
+  - the display held awake while TouchDesigner runs.
+
+  Off only releases the hold: the timeouts and the screen saver stay as they are, since their previous values are not known.
+
+Every change is written to the Logger. The result is shown in the read-only *Priority* and *Power Plan* fields.
+
+> On an exhibition machine, also check the GPU driver: in the NVIDIA Control Panel, *Background Application Max Frame Rate* should be Off and *Power management mode* set to *Prefer maximum performance*.
+
+## Logger and CKServer
+The Project Manager contains the CKUI Logger, available everywhere in the project with `op.Logger`:
+```python
+op.Logger.Info(me, "Scene started")
+op.Logger.Warning(me, "Sensor lost")
+op.Logger.Error(me, "File not found")
+```
+The log files are written in the *Logs* folder of the project.
+
+When *Log to CKServer* is on, each log line is also sent to CKServer in a background thread, so the network never blocks TouchDesigner. There is no queue: if the server cannot be reached, that line is not sent, and the error is printed with the next message.
+The token is read from `config.json`, it is never saved in the .tox. Without a token, only the local log files are written. Restart the project after a change:
+```json
+"CKServer": { "TokenLog": "..." }
+```
+
+## Setup errors
+A step of the Setup that fails does not stop the others. *Info* then shows the number of errors, and the Logger gives the name of the step and the Python error. Press *Manual Setup* to try again.
+A missing *Libraries* folder is not an error: it is normal on an exhibition computer.
+
+## Python
+The **Python** page manages the Python of the project:
+- create a virtual environment in the project folder (*Create Venv*),
+- install one package (*Pip Install Package*), or everything listed in `Assets/Python/requirements.txt` (*Pip Install Requirements.txt*).
 
 ## Parameters
 | Parameter | Type | Description |
@@ -37,3 +80,17 @@ It does the following:
 |Downloadterrain|Pulse| start download of Terrain library |
 |Cktdlibrary|Str| Cktd library status |
 |Downloadcktd|Pulse| start download of Cktd library |
+|Baseversion|Str| Python page: Python version of TouchDesigner (read only) |
+|Installpython|Pulse| Python page: download and install the Python version below |
+|Pythonversion|Str| Python page: Python version to install |
+|Status|Str| Python page: status of the virtual environment |
+|Version|Menu| Python page: Python used to create the virtual environment |
+|Createvenv|Pulse| Python page: create the virtual environment |
+|Venvfolder|Folder| Python page: folder of the virtual environment, relative to the project |
+|Pipinstallpackage|Pulse| Python page: install the package below in the virtual environment |
+|Package|Str| Python page: name of the package to install |
+|Pipinstallrequirements|Pulse| Python page: install `Assets/Python/requirements.txt` |
+|Highpriority|Toggle| Performance page: run TouchDesigner in the Windows High priority class (On by default) |
+|Highperformancepower|Toggle| Performance page: switch Windows to the High performance power plan (On by default) |
+|Prioritystatus|Str| Performance page: current process priority (read only) |
+|Powerplanstatus|Str| Performance page: active Windows power plan (read only) |

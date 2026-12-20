@@ -1,5 +1,5 @@
 ﻿# CKLib UI Sensors Module
-## Version 1.023
+## Version 1.037
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors)
@@ -21,11 +21,5 @@ All CKLib UI Sensors Modules appear on the top menu bar for easy access.
 ## Sensor Modules
 
 - [Kinect Azure](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure)
-- Orbbec Astra2
 - [Multi Lidar Area Blob](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
 - [Leap Motion](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion)
-
-
-
-
-

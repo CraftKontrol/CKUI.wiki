@@ -1,5 +1,5 @@
 # Kinect Azure In TOP
-## Version 1.046
+## Version 1.05
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors) > [Kinect Azure](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure)
@@ -33,7 +33,7 @@ The Kinect tab is divided in two areas : Parameters and the Viewer.
 
 
 The Yellow box in the viewer represents the bounding box used for depth cropping.
-Everthing outside of this box will be ignored in the depth data.
+Everything outside of this box will be ignored in the depth data.
 
 3. Calibrate the Kinect Azure device using the Calibration page.
 
@@ -68,6 +68,7 @@ The Calibration page allows to adjust the position, rotation and scale of the Po
 |Deviceheader|Header||
 |Relayaddress|Str| The IP address of the Kinect Azure Relay Bluetooth device. |
 |Activedevice|Toggle| Indicates if the Kinect Azure device is active. |
+|Sensor|StrMenu| The Kinect Azure sensor to use, when several are connected. |
 |Fps|Menu| The frames per second (FPS) for the sensor. |
 |Colorres|Menu| The resolution for the color stream. |
 |Depthmode|Menu| The mode for the depth stream. |

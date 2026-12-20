@@ -16,7 +16,7 @@ The rendering module provides parameters to adjust the main rendering and generi
 - The Bloom page allows to adjust the Bloom effect settings.
 - The Starburst page allows to adjust the Starburst effect settings.
 
-#### Troobleshooting
+#### Troubleshooting
 - Ensure that the resolution settings are compatible with the connected monitors.
 - Verify that the antialiasing settings are appropriate for the performance requirements of your application.
 - Check if the post processing effects settings are correctly configured for the desired visual output.
