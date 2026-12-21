@@ -1,5 +1,5 @@
 # CKLib UI Project Manager Module
-## Version 1.041
+## Version 1.049
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Project Manager](https://github.com/CraftKontrol/CKUI/wiki/ProjectManager)
@@ -19,6 +19,7 @@ It does the following:
 - Check for WebLogger module installation
 - Set the TouchDesigner process priority to High (Windows)
 - Switch the Windows power plan to High performance
+- Check the versions of the modules and update them
 
 ## Performance
 Applied at startup (during Setup) and again whenever one of the two toggles on the **Performance** page changes.
@@ -38,6 +39,8 @@ Every change is written to the Logger. The result is shown in the read-only *Pri
 > On an exhibition machine, also check the GPU driver: in the NVIDIA Control Panel, *Background Application Max Frame Rate* should be Off and *Power management mode* set to *Prefer maximum performance*.
 
 ## Logger and CKServer
+The main Logger options are also in the System tab, Performance view: level, textport, file, log folder and CKServer.
+
 The Project Manager contains the CKUI Logger, available everywhere in the project with `op.Logger`:
 ```python
 op.Logger.Info(me, "Scene started")
@@ -61,6 +64,17 @@ The **Python** page manages the Python of the project:
 - create a virtual environment in the project folder (*Create Venv*),
 - install one package (*Pip Install Package*), or everything listed in `Assets/Python/requirements.txt` (*Pip Install Requirements.txt*).
 
+## Updates
+10 seconds after the startup, the Project Manager compares the version of each module with the library, and opens a dialog if there is something new. Choose the modules, then **Update** or **Later**.
+- The dialog opens once for each new version. **Check Updates** opens it again.
+- It stays closed when an output is open (a show is running), or when the library is not on the computer. The Logger gives the new versions.
+- Without an answer, it closes after 30 seconds and nothing changes.
+- A module that is newer in the project is shown, but never replaced.
+
+An update keeps the settings, the scenes, the sensors, the audio engines and the image effects of the project. **Other changes made inside a module are replaced**: uncheck the module to keep them.
+The project file and the old modules are copied in the *Backup* folder. Save the project and restart it after an update.
+> note: a project made before version 1.044 cannot update itself. Replace its Project Manager by the one of the library once, then use Check Updates.
+
 ## Parameters
 | Parameter | Type | Description |
 |----------------------|------|---------------------------------|
@@ -80,6 +94,7 @@ The **Python** page manages the Python of the project:
 |Downloadterrain|Pulse| start download of Terrain library |
 |Cktdlibrary|Str| Cktd library status |
 |Downloadcktd|Pulse| start download of Cktd library |
+|Checkupdates|Pulse| compare the modules with the library and open the update dialog |
 |Baseversion|Str| Python page: Python version of TouchDesigner (read only) |
 |Installpython|Pulse| Python page: download and install the Python version below |
 |Pythonversion|Str| Python page: Python version to install |

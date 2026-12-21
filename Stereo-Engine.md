@@ -1,5 +1,5 @@
 # CKLib UI Stereo Engine Module
-## Version 1.003
+## Version 1.007
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Audio](https://github.com/CraftKontrol/CKUI/wiki/Audio) > [Stereo Engine](https://github.com/CraftKontrol/CKUI/wiki/Stereo-Engine)
@@ -43,6 +43,7 @@ There is various real-time audio analysis visualisations, like frequencies, volu
 
 
 ## Troubleshooting
+- If the frame rate is low, turn off **Analyse** (Rythm panel) when no scene uses the spectrum or the rhythm.
 - Make sure to select the correct audio drivers and devices in the parameters.
 - If you experience audio glitches or dropouts, try increasing the buffer size in the audio driver settings.
 - Ensure that no other applications are using the same audio devices simultaneously, as this can cause conflicts
@@ -61,10 +62,12 @@ There is various real-time audio analysis visualisations, like frequencies, volu
 |Play|Toggle| Play / Stop button|
 |Audiofile|File|Allows selection of an audio file for playback|
 |Output|| The audio output panel|
+|Volume|Float| Master volume in dB: 0 = original level, -60 = silence. Saved in config.json|
 |Active|Toggle| Activates / deactivates the audio output|
 |Driver3|Menu| The output audio driver selection menu|
 |Device3|Menu| The output audio device selection menu|
 |Rythm|| The rhythm detection panel|
+|Analyse|Toggle| Spectrum and rhythm detection. Off: the values stay at 0, the sound continues|
 |Autodetect|Toggle| Enables or disables automatic rhythm detection|
 |Lowbandhz|Float| Sets the low frequency band cutoff in Hz|
 |Midbandhz|Float| Sets the mid frequency band cutoff in Hz|

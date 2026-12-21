@@ -1,5 +1,5 @@
 # Multi Lidar Area Blob
-## Version 1.025
+## Version 1.031
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors) > [Multi Lidar Area Blob](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
@@ -50,6 +50,9 @@ Features:
 
 ![Multi Lidar calibration process](https://github.com/user-attachments/assets/e3b17987-f382-413a-a9ef-75e56064585c)
 <br/><br/>
+
+## Preview
+The preview of the Sensors tab is a cameraViewport of the TouchDesigner Palette: the mouse orbits, pans and zooms like in the 3D viewers of TouchDesigner. It renders only when the sensor is active.
 
 ## Troubleshooting
 - Ensure the Lidar sensors are properly connected and powered on.

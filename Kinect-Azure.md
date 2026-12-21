@@ -1,5 +1,5 @@
 # Kinect Azure In TOP
-## Version 1.05
+## Version 1.055
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Sensors](https://github.com/CraftKontrol/CKUI/wiki/Sensors) > [Kinect Azure](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure)
@@ -28,7 +28,7 @@ The Kinect tab is divided in two areas : Parameters and the Viewer.
 > * The Parameters area allows to configure the Kinect Azure device settings, streams, body tracking and calibration.
 > * The Viewer area provides a real-time preview of the selected data stream (Point Cloud, Body Tracking).
 
-> note: to navigate in the viewer use left click = orbit, Middle click = Zoom, Right click = Pan.
+> note: the viewer is a cameraViewport of the TouchDesigner Palette: the mouse orbits, pans and zooms like in the 3D viewers of TouchDesigner. It renders only when the sensor is active.
 
 
 

@@ -1,5 +1,7 @@
 ## CKUI
 ### [Home](https://github.com/CraftKontrol/CKUI/wiki/Home)
+### [Installation](https://github.com/CraftKontrol/CKUI/wiki/Installation)
+### [Create a scene](https://github.com/CraftKontrol/CKUI/wiki/Create-a-scene)
 ### [Project Manager](https://github.com/CraftKontrol/CKUI/wiki/ProjectManager)
 ### [UI](https://github.com/CraftKontrol/CKUI/wiki/Ui)
 ### [System](https://github.com/CraftKontrol/CKUI/wiki/System)
@@ -11,6 +13,8 @@
 > ### [Kinect Azure](https://github.com/CraftKontrol/CKUI/wiki/Kinect-Azure)
 > ### [Multi Lidar](https://github.com/CraftKontrol/CKUI/wiki/MultiLidarAreaBlob)
 > ### [Leap Motion](https://github.com/CraftKontrol/CKUI/wiki/Leap-Motion)
+> ### [Multi Touch](https://github.com/CraftKontrol/CKUI/wiki/Multi-Touch)
+> ### [Serial](https://github.com/CraftKontrol/CKUI/wiki/Serial)
 ### [Audio](https://github.com/CraftKontrol/CKUI/wiki/Audio)
 > ### [Stereo Engine](https://github.com/CraftKontrol/CKUI/wiki/Stereo-Engine)
 ### [External](https://github.com/CraftKontrol/CKUI/wiki/External)

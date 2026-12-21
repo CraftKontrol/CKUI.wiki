@@ -1,5 +1,5 @@
 # CKLib UI Audio Module
-## Version 1.037
+## Version 1.042
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [Audio](https://github.com/CraftKontrol/CKUI/wiki/Audio)

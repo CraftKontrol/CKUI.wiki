@@ -1,5 +1,5 @@
 ﻿# CKLib UI Main System
-## Version 1.04
+## Version 1.043
 ### Author: Arnaud Cassone © Artcraft Visuals
 
 >[CKUI](https://github.com/CraftKontrol/CKUI/wiki) > [UI](https://github.com/CraftKontrol/CKUI/wiki/Ui)
@@ -19,7 +19,7 @@ Open the output window first (Output tab), then press the button:
 
 Press **F5** to release the mouse and come back to the control window. The mouse is also released when TouchDesigner closes.
 
-> note: Perform mode works on the first output (Window1).
+Several outputs can be open, but only one is protected: choose it with **Protected Output** (0 = the first one).
 
 ## Troubleshooting
 - **The Perform button does nothing:** the output window is not open. Open it in the [Output](https://github.com/CraftKontrol/CKUI/wiki/Output) tab.
@@ -37,3 +37,4 @@ Each color has four parameters, with the suffix r, g, b and a.
 |Textcolor|RGBA| Color of the labels |
 |Textcoloron|RGBA| Text color of a button when On |
 |Textcoloroff|RGBA| Text color of a button when Off |
+|Protectedoutput|Int| Perform page: output protected by the Perform mode, the first one is 0 |
